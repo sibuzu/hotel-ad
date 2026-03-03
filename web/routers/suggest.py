@@ -3,6 +3,7 @@ web/routers/suggest.py - 飯店推薦 API
 """
 import json
 import os
+import random
 import sys
 from pathlib import Path
 
@@ -67,9 +68,9 @@ def suggest(req: SuggestRequest):
     if not hotels:
         raise HTTPException(status_code=404, detail=f"{region} 沒有飯店資料")
 
-    # 依評分排序，取 Top N 傳給 LLM
-    sorted_hotels = sorted(hotels, key=lambda h: h.get("score", 0), reverse=True)
-    candidate_hotels = sorted_hotels[:MAX_HOTELS_TO_LLM]
+    # 每次隨機抽樣，讓每次推薦結果都不同
+    sample_size = min(MAX_HOTELS_TO_LLM, len(hotels))
+    candidate_hotels = random.sample(hotels, sample_size)
     hotel_list_json = json.dumps(
         [build_hotel_summary(h) for h in candidate_hotels],
         ensure_ascii=False,
@@ -84,7 +85,7 @@ def suggest(req: SuggestRequest):
 天氣狀況：{weather_description}
 
 任務：從以上飯店中，挑選出**最適合在此天氣下入住**的 5 間飯店。
-考量天氣因素（例如下雨時室內設施重要、晴天時適合海景等），選出最有特色的飯店。
+請依天氣因素（例如下雨時室內設施重要、晴天時適合海景等），選出最有特色的飯店。
 並且為每間飯店**各別**撰寫一則吸引人的廣告文案。
 
 每則 ad 文案需要：
