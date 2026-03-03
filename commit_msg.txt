@@ -1,0 +1,6 @@
+feat: 新增飯店地區分類與天氣預測功能
+
+- 新增 group_region.py：將 data/desc/ 下的飯店資料依地址與關鍵字自動分區，並匯出各縣市獨立 JSON（包含馬祖、澎湖等外島）。
+- 新增 get_weather.py：串接 OpenWeatherMap API，取得各縣市 5 天預測供生成後續行程與廣告。
+- 新增 concise_hotel_desc.py / concise_all_desc.py：精簡原始 HTML 內的設施等多項關鍵屬性萃取至 JSON 中。
+- 新增／更新相關 spec/*.md 及 .gitignore
