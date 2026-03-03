@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>台灣飯店廣告生成器 🏨</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap');
+
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+        }
+
+        .gradient-bg {
+            background: linear-gradient(135deg, #1e3a5f 0%, #2d6a9f 50%, #1a5276 100%);
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .spinner {
+            border: 3px solid rgba(255, 255, 255, 0.2);
+            border-top-color: #60a5fa;
+            border-radius: 50%;
+            width: 24px;
+            height: 24px;
+            animation: spin 0.8s linear infinite;
+            display: inline-block;
+        }
+
+        @keyframes spin {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        .hotel-card {
+            background: rgba(255, 255, 255, 0.08);
+            border-left: 3px solid #60a5fa;
+            transition: all 0.2s;
+        }
+
+        .hotel-card:hover {
+            background: rgba(255, 255, 255, 0.13);
+            transform: translateX(2px);
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #2563eb, #1d4ed8);
+            transition: all 0.2s;
+        }
+
+        .btn-primary:hover:not(:disabled) {
+            background: linear-gradient(135deg, #1d4ed8, #1e40af);
+            transform: translateY(-1px);
+            box-shadow: 0 4px 12px rgba(37, 99, 235, 0.4);
+        }
+
+        .btn-primary:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        .btn-green {
+            background: linear-gradient(135deg, #059669, #047857);
+            transition: all 0.2s;
+        }
+
+        .btn-green:hover:not(:disabled) {
+            background: linear-gradient(135deg, #047857, #065f46);
+            transform: translateY(-1px);
+            box-shadow: 0 4px 12px rgba(5, 150, 105, 0.4);
+        }
+
+        .btn-green:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        select,
+        input,
+        textarea {
+            background: rgba(255, 255, 255, 0.1) !important;
+            border: 1px solid rgba(255, 255, 255, 0.2) !important;
+            color: white !important;
+        }
+
+        select option {
+            background: #1e3a5f;
+            color: white;
+        }
+
+        .radio-label {
+            cursor: pointer;
+            padding: 6px 16px;
+            border-radius: 9999px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: all 0.2s;
+        }
+
+        .radio-label.active {
+            background: rgba(96, 165, 250, 0.25);
+            border-color: #60a5fa;
+        }
+
+        textarea::placeholder,
+        input::placeholder {
+            color: rgba(255, 255, 255, 0.4) !important;
+        }
+
+        pre {
+            white-space: pre-wrap;
+            word-break: break-word;
+        }
+    </style>
+</head>
+
+<body class="gradient-bg min-h-screen text-white">
+
+    <div class="max-w-4xl mx-auto px-4 py-10">
+
+        <!-- Header -->
+        <div class="text-center mb-10">
+            <h1 class="text-4xl font-bold mb-2">🏨 台灣飯店廣告生成器</h1>
+            <p class="text-blue-200 text-lg">依天氣推薦飯店，自動生成吸引人的廣告文案</p>
+        </div>
+
+        <!-- Form Card -->
+        <div class="card rounded-2xl p-6 mb-6 space-y-5">
+
+            <!-- Region -->
+            <div>
+                <label class="block text-sm font-medium text-blue-200 mb-2">📍 選擇地區</label>
+                <select id="regionSelect"
+                    class="w-full rounded-lg px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-blue-400">
+                    <option value="">— 載入中 —</option>
+                </select>
+            </div>
+
+            <!-- Weather Mode -->
+            <div>
+                <label class="block text-sm font-medium text-blue-200 mb-2">🌤 天氣資訊</label>
+                <div class="flex gap-3 mb-3">
+                    <label class="radio-label active" id="label-auto">
+                        <input type="radio" name="weatherMode" value="auto" checked class="hidden" /> 自動查詢
+                    </label>
+                    <label class="radio-label" id="label-manual">
+                        <input type="radio" name="weatherMode" value="manual" class="hidden" /> 手動輸入
+                    </label>
+                </div>
+                <div id="weatherPreview" class="text-sm text-blue-300 italic hidden"></div>
+                <textarea id="weatherInput" rows="2" placeholder="例如：下大雨、氣溫 18 度"
+                    class="hidden w-full rounded-lg px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-blue-400 text-sm resize-none"></textarea>
+            </div>
+
+            <!-- Generate Button -->
+            <button id="generateBtn" onclick="generate()"
+                class="btn-primary w-full py-3 rounded-xl font-bold text-lg flex items-center justify-center gap-3">
+                <span id="generateBtnText">✨ 生成推薦</span>
+                <span id="generateSpinner" class="spinner hidden"></span>
+            </button>
+        </div>
+
+        <!-- Results -->
+        <div id="results" class="hidden space-y-5">
+            <div class="flex items-center gap-3">
+                <h2 class="text-2xl font-bold">🎯 推薦飯店</h2>
+                <span id="weatherBadge"
+                    class="text-sm bg-blue-900/60 border border-blue-500/40 rounded-full px-3 py-1 text-blue-200"></span>
+            </div>
+
+            <div id="hotelList" class="space-y-4"></div>
+
+            <!-- Image Generation -->
+            <div class="card rounded-2xl p-6 mt-6">
+                <h3 class="text-xl font-bold mb-4">🎨 生成廣告圖片</h3>
+
+                <button id="imageBtn" onclick="generateImage()"
+                    class="btn-green w-full py-3 rounded-xl font-bold text-lg flex items-center justify-center gap-3">
+                    <span id="imageBtnText">🖼 生成圖片</span>
+                    <span id="imageSpinner" class="spinner hidden"></span>
+                </button>
+            </div>
+
+            <!-- Image Output -->
+            <div id="imageResult" class="hidden card rounded-2xl p-4">
+                <h3 class="text-lg font-semibold mb-3">🖼 生成的廣告圖片</h3>
+                <img id="generatedImage" src="" alt="生成的廣告圖片" class="w-full rounded-xl object-cover max-h-[600px]" />
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        let allHotels = [];
+        let currentRegion = '';
+        let currentWeather = '';
+
+        // ── Init ──────────────────────────────────────────────
+        async function init() {
+            const res = await fetch('/api/regions');
+            const { regions } = await res.json();
+            const sel = document.getElementById('regionSelect');
+            sel.innerHTML = regions.map(r => `<option value="${r}">${r}</option>`).join('');
+            sel.value = '宜蘭';
+
+            // Weather mode toggle
+            document.querySelectorAll('input[name="weatherMode"]').forEach(radio => {
+                radio.addEventListener('change', () => {
+                    const isManual = radio.value === 'manual';
+                    document.getElementById('weatherInput').classList.toggle('hidden', !isManual);
+                    document.getElementById('weatherPreview').classList.toggle('hidden', isManual);
+                    document.getElementById('label-auto').classList.toggle('active', !isManual);
+                    document.getElementById('label-manual').classList.toggle('active', isManual);
+                    if (!isManual) fetchWeatherPreview();
+                });
+            });
+
+            sel.addEventListener('change', () => {
+                if (getWeatherMode() === 'auto') fetchWeatherPreview();
+            });
+
+            fetchWeatherPreview();
+        }
+
+        function getWeatherMode() {
+            return document.querySelector('input[name="weatherMode"]:checked').value;
+        }
+
+        async function fetchWeatherPreview() {
+            const region = document.getElementById('regionSelect').value;
+            if (!region) return;
+            const el = document.getElementById('weatherPreview');
+            el.textContent = '正在查詢天氣...';
+            el.classList.remove('hidden');
+            try {
+                const res = await fetch(`/api/weather/${encodeURIComponent(region)}`);
+                const { weather } = await res.json();
+                el.innerHTML = weather.split('\n').map(l => `• ${l}`).join('<br>');
+            } catch {
+                el.textContent = '無法取得天氣資料';
+            }
+        }
+
+        // ── Generate ──────────────────────────────────────────
+        async function generate() {
+            const region = document.getElementById('regionSelect').value;
+            if (!region) return alert('請選擇地區');
+
+            let weather = '';
+            if (getWeatherMode() === 'auto') {
+                weather = document.getElementById('weatherPreview').innerText.replace(/^• /gm, '');
+            } else {
+                weather = document.getElementById('weatherInput').value.trim();
+                if (!weather) return alert('請輸入天氣描述');
+            }
+
+            setGenerating(true);
+            document.getElementById('results').classList.add('hidden');
+            document.getElementById('imageResult').classList.add('hidden');
+
+            try {
+                const res = await fetch('/api/suggest', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ region, weather }),
+                });
+                if (!res.ok) {
+                    const err = await res.json();
+                    throw new Error(err.detail || '生成失敗');
+                }
+                const data = await res.json();
+                allHotels = data.hotels || [];
+                currentRegion = data.region || '';
+                currentWeather = data.weather_description || '';
+                renderResults(data);
+            } catch (e) {
+                alert('錯誤：' + e.message);
+            } finally {
+                setGenerating(false);
+            }
+        }
+
+        function setGenerating(v) {
+            document.getElementById('generateBtn').disabled = v;
+            document.getElementById('generateBtnText').textContent = v ? '生成中...' : '✨ 生成推薦';
+            document.getElementById('generateSpinner').classList.toggle('hidden', !v);
+        }
+
+        function renderResults(data) {
+            document.getElementById('weatherBadge').textContent = `${data.region} · ${data.weather_description.split('\n')[0]}`;
+
+            const list = document.getElementById('hotelList');
+            list.innerHTML = data.hotels.map((h, i) => `
+      <div class="hotel-card rounded-xl p-5">
+        <div class="flex items-start justify-between mb-3">
+          <div>
+            <span class="text-blue-400 font-bold text-lg mr-2">#${i + 1}</span>
+            <a href="${h.url}" target="_blank" rel="noopener"
+               class="font-semibold text-lg hover:text-blue-300 underline decoration-dotted">${h.name}</a>
+          </div>
+          <a href="${h.url}" target="_blank" rel="noopener"
+             class="text-xs bg-blue-800/50 hover:bg-blue-700/60 border border-blue-600/40 rounded-full px-3 py-1 whitespace-nowrap ml-3 transition-colors">
+            查看訂房 →
+          </a>
+        </div>
+        <pre class="text-sm text-gray-200 leading-relaxed">${h.ad || ''}</pre>
+      </div>
+    `).join('');
+
+            document.getElementById('results').classList.remove('hidden');
+            document.getElementById('results').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+
+        // ── Image Generation ──────────────────────────────────
+        async function generateImage() {
+            if (!allHotels.length) return;
+            const model = 'gemini-image';
+
+            // 組合 prompt：首行加上地區與天氣，再列出所有飯店 name + ad
+            const header = `region: ${currentRegion}\nweather: ${currentWeather}`;
+            const hotelsPrompt = allHotels.map((h, i) =>
+                `hotel: ${h.name}\n features: ${h.ad || ''}`
+            ).join('\n\n');
+            const fullPrompt = `${header}\n\n${hotelsPrompt}`;
+
+            setImageGenerating(true);
+            document.getElementById('imageResult').classList.add('hidden');
+
+            try {
+                const res = await fetch('/api/generate-image', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ prompt: fullPrompt, model }),
+                });
+                if (!res.ok) {
+                    const err = await res.json();
+                    throw new Error(err.detail || '圖片生成失敗');
+                }
+                const { image_url } = await res.json();
+                document.getElementById('generatedImage').src = image_url;
+                document.getElementById('imageResult').classList.remove('hidden');
+                document.getElementById('imageResult').scrollIntoView({ behavior: 'smooth', block: 'start' });
+            } catch (e) {
+                alert('圖片生成錯誤：' + e.message);
+            } finally {
+                setImageGenerating(false);
+            }
+        }
+
+        function setImageGenerating(v) {
+            document.getElementById('imageBtn').disabled = v;
+            document.getElementById('imageBtnText').textContent = v ? '生成中...' : '🖼 生成圖片';
+            document.getElementById('imageSpinner').classList.toggle('hidden', !v);
+        }
+
+        init();
+    </script>
+</body>
+
+</html>
