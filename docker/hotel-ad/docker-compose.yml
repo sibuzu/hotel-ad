@@ -1,0 +1,17 @@
+services:
+  hotel-ad:
+    build:
+      context: ../..
+      dockerfile: docker/hotel-ad/Dockerfile
+    container_name: hotel-ad
+    ports:
+      - "18889:8000"
+    env_file:
+      - ../../.env
+    restart: unless-stopped
+    networks:
+      - sibuzu-net
+
+networks:
+  sibuzu-net:
+    external: true
