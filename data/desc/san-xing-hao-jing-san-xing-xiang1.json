@@ -1,0 +1,40 @@
+{
+  "hotel_id": "11880282",
+  "name": "三星好境 Awake 二館丨宜蘭包棟丨寵物友善",
+  "url": "https://www.booking.com/hotel/tw/san-xing-hao-jing-san-xing-xiang1.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "三星鄉No. 5-2, Lane 279, Section 1, Zhongxing Road,",
+    "locality": "No. 5-2, Lane 279, Section 1, Zhongxing Road",
+    "region": "宜蘭縣",
+    "country": "臺灣",
+    "postal_code": "266"
+  },
+  "latitude": 24.696736465351442,
+  "longitude": 121.71214123624573,
+  "score": 9.6,
+  "review_count": 35,
+  "description": "三星好境 Awake 二館丨宜蘭包棟丨寵物友善位於三星鄉，距離羅東車站 7.7 公里，距離礁溪火車站 20 公里。這間住宿的住客可以使用陽台、免費私人停車位和 WiFi（免費）。 這間空調度假屋可直達露台，有 4 間臥室和設備齊全的廚房。住宿提供平面電視。 台北松山機場距離住宿 61 公里。",
+  "amenities": [
+    "禁菸客房",
+    "免費停車",
+    "免費無線網路",
+    "電動車充電站",
+    "廚房",
+    "毛巾",
+    "平面電視",
+    "暖氣",
+    "陽台",
+    "露台",
+    "景觀",
+    "半獨立式",
+    "空調",
+    "全面禁菸",
+    "滅火器",
+    "住宿外設有監視器",
+    "公共區域設有監視器",
+    "偵煙探測器",
+    "一氧化碳偵測器",
+    "中文"
+  ]
+}

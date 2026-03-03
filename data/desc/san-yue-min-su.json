@@ -1,0 +1,26 @@
+{
+  "hotel_id": "13580157",
+  "name": "三悅民宿",
+  "url": "https://www.booking.com/hotel/tw/san-yue-min-su.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "綠島鄉台東縣綠島鄉南寮漁港2-13號",
+    "locality": "台東縣綠島鄉南寮漁港2-13號",
+    "region": "台東縣",
+    "country": "臺灣",
+    "postal_code": "951"
+  },
+  "latitude": 22.6573924899844,
+  "longitude": 121.475225232821,
+  "score": 9.2,
+  "review_count": 12,
+  "description": "三悅民宿提供位於綠島鄉的住宿，距離石浪海灘（Shilang Beach）只需走一點路，距離綠島燈塔 3.1 公里。 三悅民宿距離朝日溫泉 4.7 公里，距離綠島人權文化園區 5.2 公里。台東機場距離住宿 45 公里。",
+  "amenities": [
+    "免費停車",
+    "私人衛浴",
+    "停車場",
+    "可攜帶寵物",
+    "全面禁菸",
+    "中文"
+  ]
+}

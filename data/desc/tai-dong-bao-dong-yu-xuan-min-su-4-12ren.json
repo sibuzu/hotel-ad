@@ -1,0 +1,41 @@
+{
+  "hotel_id": "10230097",
+  "name": "遇軒民宿",
+  "url": "https://www.booking.com/hotel/tw/tai-dong-bao-dong-yu-xuan-min-su-4-12ren.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "台東市傳廣路181巷11號",
+    "locality": "傳廣路181巷11號",
+    "region": "台東縣",
+    "country": "臺灣",
+    "postal_code": "950"
+  },
+  "latitude": 22.7602655,
+  "longitude": 121.1432823,
+  "score": 9.6,
+  "review_count": 20,
+  "description": "Yu Hsuan Homestay 位於台東市，距離海濱公園海灘（Seaside Park Beach）僅 2.9 公里，享有園景，提供 WiFi（免費）和免費私人停車位。這間住宿距離 Taitung Night Market 不到 1 公里，設有烤肉設備。 這間空調 Villa 有 4 間獨立臥室、起居室，廚房設備齊全且附迷你吧，以及 5 間衛浴。住宿提供平面電視。 Yu Hsuan Homestay 附近的人氣景點包括 Liyushan Park、鐵花村音樂聚落和臺東鐵道藝術村。台東機場距離住宿 5 公里。",
+  "amenities": [
+    "免費停車",
+    "免費良好 WiFi（32 Mbps）",
+    "燒烤設施",
+    "早餐",
+    "私人衛浴",
+    "停車場",
+    "空調",
+    "免費無線網路",
+    "洗衣機",
+    "平面電視",
+    "廚房",
+    "迷你吧",
+    "車庫",
+    "簡易廚房",
+    "房內享用早餐",
+    "花園景",
+    "室內遊戲區",
+    "桌上遊戲／拼圖",
+    "卡拉 OK",
+    "全面禁菸",
+    "中文"
+  ]
+}

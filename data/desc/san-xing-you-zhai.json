@@ -1,0 +1,28 @@
+{
+  "hotel_id": "13485106",
+  "name": "三星悠宅-10人包棟",
+  "url": "https://www.booking.com/hotel/tw/san-xing-you-zhai.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "Pa-wang-weiNo.48, Guiren Road",
+    "locality": "No.48, Guiren Road",
+    "region": "宜蘭縣",
+    "country": "臺灣",
+    "postal_code": "266"
+  },
+  "latitude": 24.6857897203353,
+  "longitude": 121.651101077456,
+  "score": 10.0,
+  "review_count": 1,
+  "description": "三星悠宅-10人包棟提供位於 Pa-wang-wei的住宿，距離羅東車站 15 公里，距離礁溪火車站 28 公里。住宿全館提供 WiFi（免費），館內提供私人停車位。 部分房型有陽台和／或山景戶外休息區。 台北松山機場距離住宿 69 公里。",
+  "amenities": [
+    "禁菸客房",
+    "免費停車",
+    "免費無線網路",
+    "家庭房",
+    "私人衛浴",
+    "空調",
+    "全面禁菸",
+    "英語"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "hotel_id": "10259938",
+  "name": "焦糖瑪奇朵民宿",
+  "url": "https://www.booking.com/hotel/tw/jiao-tang-ma-qi-duo.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "馬公市文山路146號",
+    "locality": "文山路146號",
+    "region": "澎湖縣",
+    "country": "臺灣",
+    "postal_code": "88049"
+  },
+  "latitude": 23.56138978344,
+  "longitude": 119.583638715275,
+  "score": 9.0,
+  "review_count": 69,
+  "description": "Caramel Macchiato Homestay 位於澎湖縣的馬公市，靠近澎湖生活博物館和國立澎湖科技大學，提供 WiFi（免費）和免費私人停車位。 Caramel Macchiato Homestay 距離澎湖第一賓館 2.8 公里，距離四眼井 3 公里。澎湖機場距離住宿 6 公里。",
+  "amenities": [
+    "免費無線網路",
+    "免費停車",
+    "私人衛浴",
+    "停車場",
+    "私人停車場",
+    "空調",
+    "全面禁菸",
+    "英語",
+    "中文"
+  ]
+}

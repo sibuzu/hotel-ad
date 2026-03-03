@@ -1,0 +1,27 @@
+{
+  "hotel_id": "11432897",
+  "name": "所在行旅2館-渡咕所在 UrbanAbode2-DUGU",
+  "url": "https://www.booking.com/hotel/tw/suo-zai-xing-lu-du-gu-suo-zai-urban-abode-dugu.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "台北中正區台北市中正區忠孝西路一段50號24樓",
+    "locality": "台北市中正區忠孝西路一段50號24樓",
+    "region": "台北地區",
+    "country": "臺灣",
+    "postal_code": "100"
+  },
+  "latitude": 25.046235,
+  "longitude": 121.516053,
+  "score": 9.0,
+  "review_count": 810,
+  "description": "舒適住宿: 所在行旅2館-渡咕所在 UrbanAbode2-DUGU 位於台北，提供公寓式飯店客房，配備空調、小廚房和私人浴室。每間客房均設有餐桌、冰箱和免費盥洗用品。 便利設施: 住客可享用免費 Wi-Fi、私人辦理入住和退房、付費接駁服務、電梯、家庭房、全天候保安、快速辦理入住和退房以及行李寄存服務。其他設施還包括露台、陽台和 SPA 浴缸。 優越位置: 該公寓式飯店距離台北松山機場 5 公里，步行即可抵達台北車站，鄰近總統府（Presidential Office Building）和中正紀念堂（National Chiang Kai-Shek Memorial Hall）等景點。周邊活動包括健行步道和溜冰場。 住客滿意度: 因其便利的位置、舒適的客房以及附近便捷的公共交通選擇而獲得高度評價。",
+  "amenities": [
+    "免費無線網路",
+    "停車場（館內）",
+    "家庭房",
+    "禁菸客房",
+    "電梯",
+    "行李寄存",
+    "暖氣"
+  ]
+}

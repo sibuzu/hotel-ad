@@ -1,0 +1,41 @@
+{
+  "hotel_id": "11408463",
+  "name": "好望角莊園Cape of Good Hope",
+  "url": "https://www.booking.com/hotel/tw/hao-wang-jiao-zhuang-yuan.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "金寧鄉No. 1088, Qiongan Road",
+    "locality": "No. 1088, Qiongan Road",
+    "region": "金門縣",
+    "country": "臺灣",
+    "postal_code": ""
+  },
+  "latitude": 24.463132576914,
+  "longitude": 118.329189425607,
+  "score": 9.7,
+  "review_count": 4,
+  "description": "好望角莊園Cape of Good Hope 位在金寧鄉，距離古龍頭振威第 2.9 公里，距離國立金門大學 3.6 公里，提供 WiFi（免費）和空調。這間住宿距離慈湖 2.6 公里，設有花園和免費私人停車位。 這間民宿設有平面電視。這間民宿提供毛巾和寢具。 好望角莊園Cape of Good Hope 距離古寧頭戰史館 3.7 公里，距離金門老街 3.9 公里。金門尚義機場距離住宿 6 公里。",
+  "amenities": [
+    "禁菸客房",
+    "免費停車",
+    "免費無線網路",
+    "私人衛浴",
+    "停車場",
+    "空調",
+    "平面電視",
+    "景觀",
+    "淋浴間",
+    "私人停車場",
+    "衛生紙",
+    "毛巾",
+    "廁所",
+    "免費盥洗用品",
+    "吹風機",
+    "床單",
+    "中庭景觀",
+    "花園",
+    "全面禁菸",
+    "暖氣",
+    "中文"
+  ]
+}

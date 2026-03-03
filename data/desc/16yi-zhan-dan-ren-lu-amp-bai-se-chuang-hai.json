@@ -1,0 +1,30 @@
+{
+  "hotel_id": "13367602",
+  "name": "16驛站單人旅",
+  "url": "https://www.booking.com/hotel/tw/16yi-zhan-dan-ren-lu-amp-bai-se-chuang-hai.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "恆春西門路16號",
+    "locality": "西門路16號",
+    "region": "屏東縣",
+    "country": "臺灣",
+    "postal_code": "946"
+  },
+  "latitude": 22.0061983767244,
+  "longitude": 120.743191853603,
+  "score": 9.1,
+  "review_count": 9,
+  "description": "16 Post Station Single Tour 位於恆春，距離墾丁大街 10 公里，有附空調的客房。這間住宿距離四重溪溫泉 14 公里，距離船帆石 14 公里，距離鵝鑾鼻燈塔 19 公里。這間住宿全面禁菸，距離貓鼻頭公園 12 公里。 16 Post Station Single Tour 的櫃台可以提供該地區的旅遊相關建議。 這間住宿距離恆春古城南門 700 公尺，距離國立海洋生物博物館 10 公里。高雄國際機場距離住宿 90 公里。",
+  "amenities": [
+    "禁菸客房",
+    "空調",
+    "淋浴間",
+    "免費盥洗用品",
+    "24 小時接待櫃檯",
+    "滅火器",
+    "住宿外設有監視器",
+    "公共區域設有監視器",
+    "全面禁菸",
+    "中文"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "hotel_id": "9948558",
+  "name": "走走潛水背包旅宿",
+  "url": "https://www.booking.com/hotel/tw/zou-zou-qian-shui-bei-bao-lu-su.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "綠島鄉No. 55, Zhongliao,",
+    "locality": "No. 55, Zhongliao",
+    "region": "台東縣",
+    "country": "臺灣",
+    "postal_code": "951"
+  },
+  "latitude": 22.674272174316123,
+  "longitude": 121.47095736735916,
+  "score": 9.4,
+  "review_count": 60,
+  "description": "走走潛水背包旅宿位於綠島鄉，設有共用休息室，距離中寮海灘（Zhongliao Beach） 300 公尺，距離綠島燈塔不到 1 公里，開車前來的住客可使用免費私人停車位。這間青年旅館距離綠島人權文化園區約 2.8 公里，距離朝日溫泉 7.2 公里。 所有客房均有共用衛浴、吹風機和寢具。",
+  "amenities": [
+    "免費停車",
+    "停車場",
+    "空調",
+    "淋浴間",
+    "私人停車場",
+    "衛生紙",
+    "廁所",
+    "共用衛浴",
+    "吹風機",
+    "床單",
+    "床邊插座",
+    "公共休息區／電視區",
+    "中文"
+  ]
+}

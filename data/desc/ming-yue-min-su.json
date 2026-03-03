@@ -1,0 +1,40 @@
+{
+  "hotel_id": "12577284",
+  "name": "明月Agetsu",
+  "url": "https://www.booking.com/hotel/tw/ming-yue-min-su.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "嘉義市No. 13, Lane 32, Xingzhong Street,",
+    "locality": "No. 13, Lane 32, Xingzhong Street",
+    "region": "",
+    "country": "臺灣",
+    "postal_code": "600"
+  },
+  "latitude": 23.475721711317,
+  "longitude": 120.452247209438,
+  "score": 9.6,
+  "review_count": 60,
+  "description": "明月Agetsu 位在嘉義市，距離嘉義文化路觀光夜市 700 公尺，有花園、全面禁菸客房、全館 WiFi（免費）以及共用休息室。這間住宿距離 Chiayi Tower 2.2 公里，距離蘭潭水庫 2.9 公里，距離嘉樂福觀光夜市（Chialefu Night Market） 3.1 公里。這間家庭旅館距離吳鳳公園 10 公里，距離國家廣播文物館 11 公里。 所有房型均有共用衛浴與空調。部分客房有陽台。明月Agetsu 的每間客房都有寢具和毛巾。 這間住宿附近的人氣景點包括 Chiayi Park、嘉義市立博物館和嘉義火車站。嘉義航空站距離住宿 6 公里。",
+  "amenities": [
+    "免費無線網路",
+    "禁菸客房",
+    "衛生紙",
+    "毛巾",
+    "拖鞋",
+    "廁所",
+    "免費盥洗用品",
+    "共用衛浴",
+    "吹風機",
+    "床單",
+    "花園",
+    "床邊插座",
+    "吊衣架",
+    "公共休息區／電視區",
+    "滅火器",
+    "偵煙探測器",
+    "空調",
+    "全面禁菸",
+    "暖氣",
+    "中文"
+  ]
+}

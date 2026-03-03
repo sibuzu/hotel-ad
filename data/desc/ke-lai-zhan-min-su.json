@@ -1,0 +1,43 @@
+{
+  "hotel_id": "11526209",
+  "name": "客來棧民宿",
+  "url": "https://www.booking.com/hotel/tw/ke-lai-zhan-min-su.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "關山民族路150號",
+    "locality": "民族路150號",
+    "region": "台東縣",
+    "country": "臺灣",
+    "postal_code": "956"
+  },
+  "latitude": 23.04630498580592,
+  "longitude": 121.159570160119,
+  "score": 9.3,
+  "review_count": 16,
+  "description": "Ke Lai Inn B&B 位於關山，提供附空調和 WiFi（免費）的住宿，距離 Taitung Night Market 42 公里。 Ke Lai Inn B&B 設有附淋浴設施的私人衛浴，並提供平面電視、免費盥洗用品和吹風機。 這間住宿距離關山天后宮 600 公尺，距離關山親水公園 1.8 公里。最近的機場是台東機場，距離 Ke Lai Inn B&B 39 公里。",
+  "amenities": [
+    "禁菸客房",
+    "免費無線網路",
+    "家庭房",
+    "私人衛浴",
+    "空調",
+    "平面電視",
+    "淋浴間",
+    "有線頻道",
+    "衛生紙",
+    "毛巾",
+    "拖鞋",
+    "廁所",
+    "免費盥洗用品",
+    "吹風機",
+    "床單",
+    "清潔用品",
+    "床邊插座",
+    "用餐區",
+    "電視",
+    "全面禁菸",
+    "磁磚／大理石地板",
+    "僅可走樓梯上樓",
+    "中文"
+  ]
+}

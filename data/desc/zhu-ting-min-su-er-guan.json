@@ -1,0 +1,31 @@
+{
+  "hotel_id": "12634924",
+  "name": "東門50巷",
+  "url": "https://www.booking.com/hotel/tw/zhu-ting-min-su-er-guan.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "恆春東門路50巷10號",
+    "locality": "東門路50巷10號",
+    "region": "屏東縣",
+    "country": "臺灣",
+    "postal_code": "946"
+  },
+  "latitude": 22.0053456,
+  "longitude": 120.7492313,
+  "score": 9.3,
+  "review_count": 15,
+  "description": "東門50巷位在恆春，提供WiFi（免費），享有市景，距離墾丁大街 10 公里，距離貓鼻頭公園 12 公里。 部分房型有空調，設有陽台以及休息區和／或戶外休息區。 東門50巷距離船帆石 14 公里，距離四重溪溫泉 15 公里。高雄國際機場距離住宿 91 公里。",
+  "amenities": [
+    "免費停車",
+    "免費無線網路",
+    "家庭房",
+    "禁菸客房",
+    "私人衛浴",
+    "停車場",
+    "可攜帶寵物",
+    "空調",
+    "全面禁菸",
+    "英語",
+    "中文"
+  ]
+}

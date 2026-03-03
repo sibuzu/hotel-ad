@@ -1,0 +1,30 @@
+{
+  "hotel_id": "10696210",
+  "name": "好悅會館",
+  "url": "https://www.booking.com/hotel/tw/hao-yue-hui-guan-jin-men-xian.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "金城鎮珠浦東路4巷13弄7號",
+    "locality": "珠浦東路4巷13弄7號",
+    "region": "金門縣",
+    "country": "臺灣",
+    "postal_code": "893"
+  },
+  "latitude": 24.431372808183,
+  "longitude": 118.320273291324,
+  "score": 9.1,
+  "review_count": 118,
+  "description": "Haoyue Hotel 位在金城鎮，距離文台寶塔 2 公里，距離國立金門大學 2.4 公里。住宿全館提供 WiFi（免費）。 部分房型有用餐區和／或陽台。 Haoyue Hotel 附近的人氣景點包括清金門鎮總兵署、莒光樓和金門老街。金門尚義機場距離住宿 3 公里。",
+  "amenities": [
+    "免費無線網路",
+    "免費停車",
+    "家庭房",
+    "禁菸客房",
+    "衛生紙",
+    "私人衛浴",
+    "電熱水壺",
+    "空調",
+    "全面禁菸",
+    "中文"
+  ]
+}

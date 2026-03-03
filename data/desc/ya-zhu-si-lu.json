@@ -1,0 +1,27 @@
+{
+  "hotel_id": "11459667",
+  "name": "雅筑私旅",
+  "url": "https://www.booking.com/hotel/tw/ya-zhu-si-lu.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "Hsia-shih-pi福星路323",
+    "locality": "323 福星路",
+    "region": "台中地區",
+    "country": "臺灣",
+    "postal_code": "407"
+  },
+  "latitude": 24.1812761,
+  "longitude": 120.6451201,
+  "score": 9.0,
+  "review_count": 1,
+  "description": "雅筑私旅位於 Hsia-shih-pi，有 WiFi（免費），距離逢甲夜市 400 公尺，距離廣三 SOGO 百貨 4.3 公里，距離國立臺灣美術館 6.3 公里。這間公寓距離台中火車站 7.8 公里，距離大慶火車站 12 公里。 這間公寓有 1 間臥室、平面電視和空調。 雅筑私旅距離臺中國家歌劇院 2.6 公里，距離台中世界貿易中心 4 公里。臺中國際機場距離住宿 8 公里。",
+  "amenities": [
+    "停車場（館內）",
+    "免費無線網路",
+    "停車場",
+    "空調",
+    "平面電視",
+    "暖氣",
+    "全面禁菸"
+  ]
+}

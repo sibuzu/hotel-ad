@@ -1,0 +1,39 @@
+{
+  "hotel_id": "9981937",
+  "name": "石傘柒十 Sun story 70",
+  "url": "https://www.booking.com/hotel/tw/shi-san-qi-shi-sun-story-70.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "成功No. 70, Shisan Road.",
+    "locality": "No. 70, Shisan Road.",
+    "region": "台東縣",
+    "country": "臺灣",
+    "postal_code": "961"
+  },
+  "latitude": 23.177507421919,
+  "longitude": 121.400457869906,
+  "score": 10.0,
+  "review_count": 3,
+  "description": "石傘柒十 Sun story 70 位在成功，距離阿美族民俗中心 21 公里，距離池上站 49 公里，提供 WiFi（免費）以及附露台的花園，享有海景。 部分房型有空調，設有陽台以及休息區和／或戶外休息區。 台東機場距離住宿 65 公里。",
+  "amenities": [
+    "免費停車",
+    "禁菸客房",
+    "免費無線網路",
+    "家庭房",
+    "私人衛浴",
+    "停車場",
+    "吸菸區",
+    "露台",
+    "花園",
+    "私人入住／退房手續",
+    "空調",
+    "全面禁菸",
+    "滅火器",
+    "住宿外設有監視器",
+    "公共區域設有監視器",
+    "偵煙探測器",
+    "警報器",
+    "24 小時警衛",
+    "英語"
+  ]
+}

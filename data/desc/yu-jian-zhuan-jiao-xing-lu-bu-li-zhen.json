@@ -1,0 +1,41 @@
+{
+  "hotel_id": "13674408",
+  "name": "遇見轉角行旅",
+  "url": "https://www.booking.com/hotel/tw/yu-jian-zhuan-jiao-xing-lu-bu-li-zhen.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "埔里鎮平四街32號",
+    "locality": "平四街32號",
+    "region": "南投縣",
+    "country": "臺灣",
+    "postal_code": "545"
+  },
+  "latitude": 23.9686522,
+  "longitude": 120.9758337,
+  "score": 9.0,
+  "review_count": 2,
+  "description": "遇見轉角行旅位在埔里鎮。 每個房型都設有私人衛浴和淋浴設施、空調、平面電視以及冰箱。 臺中國際機場距離住宿 66 公里。",
+  "amenities": [
+    "免費停車",
+    "所有客房都有咖啡／沏茶設施",
+    "私人衛浴",
+    "停車場",
+    "空調",
+    "平面電視",
+    "淋浴間",
+    "衛生紙",
+    "毛巾",
+    "拖鞋",
+    "廁所",
+    "吹風機",
+    "床單",
+    "餐桌",
+    "電熱水壺",
+    "冰箱",
+    "茶／咖啡沖泡設備",
+    "全面禁菸",
+    "暖氣",
+    "英語",
+    "中文"
+  ]
+}

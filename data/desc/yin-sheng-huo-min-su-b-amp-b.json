@@ -1,0 +1,25 @@
+{
+  "hotel_id": "13093125",
+  "name": "隱生活民宿 B&B",
+  "url": "https://www.booking.com/hotel/tw/yin-sheng-huo-min-su-b-amp-b.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "成功成功鎮基翬路31號",
+    "locality": "成功鎮基翬路31號",
+    "region": "台東縣",
+    "country": "臺灣",
+    "postal_code": "961"
+  },
+  "latitude": 23.1200351,
+  "longitude": 121.4006363,
+  "score": 9.3,
+  "review_count": 44,
+  "description": "Hidden Life B&B 位在成功，距離阿美族民俗中心 15 公里，距離台東加路蘭海岸 46 公里，有全館 WiFi（免費）。這間住宿全面禁菸，距離離石海灘（Lishi Beach） 1.1 公里。 Hidden Life B&B 距離小野柳 47 公里。台東機場距離住宿 59 公里。",
+  "amenities": [
+    "禁菸客房",
+    "免費無線網路",
+    "空調",
+    "全面禁菸",
+    "中文"
+  ]
+}

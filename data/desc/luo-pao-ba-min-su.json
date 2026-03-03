@@ -1,0 +1,36 @@
+{
+  "hotel_id": "12144382",
+  "name": "落跑吧民宿",
+  "url": "https://www.booking.com/hotel/tw/luo-pao-ba-min-su.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "台東市No. 3, Lane 5, Datong Road,",
+    "locality": "No. 3, Lane 5, Datong Road",
+    "region": "台東縣",
+    "country": "臺灣",
+    "postal_code": "950"
+  },
+  "latitude": 22.7498235,
+  "longitude": 121.1569935,
+  "score": 9.6,
+  "review_count": 67,
+  "description": "落跑吧民宿位於台東市，提供附空調和 WiFi（免費）的住宿，距離海濱公園海灘（Seaside Park Beach） 1 公里。 落跑吧民宿附近的人氣景點包括 Taitung Night Market、馬卡巴嗨公園和台東海濱公園。台東機場距離住宿 6 公里。",
+  "amenities": [
+    "免費無線網路",
+    "禁菸客房",
+    "衛生紙",
+    "拖鞋",
+    "廁所",
+    "吹風機",
+    "淋浴間",
+    "床單",
+    "床邊插座",
+    "吊衣架",
+    "空調",
+    "全面禁菸",
+    "暖氣",
+    "僅可走樓梯上樓",
+    "英語",
+    "中文"
+  ]
+}

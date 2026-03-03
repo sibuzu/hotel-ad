@@ -1,0 +1,33 @@
+{
+  "hotel_id": "9938940",
+  "name": "鹿角民宿",
+  "url": "https://www.booking.com/hotel/tw/antler-guest-house-lu-jiao-min-su.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "馬公市西衛里五福路100之2號",
+    "locality": "西衛里五福路100之2號",
+    "region": "澎湖縣",
+    "country": "臺灣",
+    "postal_code": "880"
+  },
+  "latitude": 23.581062,
+  "longitude": 119.5764608,
+  "score": 9.5,
+  "review_count": 120,
+  "description": "Antler Guest House 位於澎湖縣的馬公市，靠近國立澎湖科技大學，提供 WiFi（免費）和免費私人停車位。 部分房型有用餐區和／或陽台。 Antler Guest House 提供露台。 這間住宿距離澎湖生活博物館 2.1 公里，距離澎湖第一賓館 2.4 公里。澎湖機場距離住宿 6 公里。",
+  "amenities": [
+    "免費無線網路",
+    "家庭房",
+    "免費停車",
+    "禁菸客房",
+    "私人衛浴",
+    "停車場",
+    "私人停車場",
+    "車庫",
+    "露台",
+    "空調",
+    "全面禁菸",
+    "英語",
+    "中文"
+  ]
+}

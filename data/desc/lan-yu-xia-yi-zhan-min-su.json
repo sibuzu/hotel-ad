@@ -1,0 +1,41 @@
+{
+  "hotel_id": "13679276",
+  "name": "蘭嶼夏一棧民宿XYZ Inn",
+  "url": "https://www.booking.com/hotel/tw/lan-yu-xia-yi-zhan-min-su.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "蘭嶼鄉2nd Floor, No. 116, Fisherman",
+    "locality": "2nd Floor, No. 116, Fisherman",
+    "region": "台東縣",
+    "country": "臺灣",
+    "postal_code": "952"
+  },
+  "latitude": 22.02730630779673,
+  "longitude": 121.5422730591469,
+  "score": 9.7,
+  "review_count": 4,
+  "description": "蘭嶼夏一棧民宿XYZ Inn 位於台東縣的蘭嶼鄉，附設免費私人停車位。 住客還可以在共用休息室放鬆身心。",
+  "amenities": [
+    "禁菸客房",
+    "免費停車",
+    "家庭房",
+    "私人衛浴",
+    "停車場",
+    "可攜帶寵物",
+    "海灘",
+    "私人停車場",
+    "行李寄存",
+    "吸菸區",
+    "公共廚房",
+    "公共休息區／電視區",
+    "腳踏車租借",
+    "租車服務",
+    "空調",
+    "全面禁菸",
+    "隔音客房",
+    "滅火器",
+    "偵煙探測器",
+    "鑰匙進出",
+    "中文"
+  ]
+}

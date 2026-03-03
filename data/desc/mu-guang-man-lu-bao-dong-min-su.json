@@ -1,0 +1,32 @@
+{
+  "hotel_id": "11985923",
+  "name": "沐光漫旅",
+  "url": "https://www.booking.com/hotel/tw/mu-guang-man-lu-bao-dong-min-su.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "冬山鄉No. 41, Lane 22, East 2nd Road,",
+    "locality": "No. 41, Lane 22, East 2nd Road",
+    "region": "宜蘭縣",
+    "country": "臺灣",
+    "postal_code": "269"
+  },
+  "latitude": 24.663089891621,
+  "longitude": 121.800481897098,
+  "score": 9.6,
+  "review_count": 10,
+  "description": "沐光漫旅位在冬山鄉，距離羅東車站 3.9 公里，距離礁溪火車站 23 公里，提供 WiFi（免費）以及附露台的花園，享有園景。 部分房型有空調，設有陽台以及休息區和／或戶外休息區。 台北松山機場距離住宿 59 公里。",
+  "amenities": [
+    "免費停車",
+    "家庭房",
+    "免費無線網路",
+    "禁菸客房",
+    "私人衛浴",
+    "停車場",
+    "私人停車場",
+    "露台",
+    "花園",
+    "空調",
+    "全面禁菸",
+    "中文"
+  ]
+}

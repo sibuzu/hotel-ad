@@ -1,0 +1,37 @@
+{
+  "hotel_id": "12014665",
+  "name": "森雅旅宿",
+  "url": "https://www.booking.com/hotel/tw/sen-ya-lu-su-heng-chun-zhen2.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "恆春環城北路132號",
+    "locality": "環城北路132號",
+    "region": "屏東縣",
+    "country": "臺灣",
+    "postal_code": "946"
+  },
+  "latitude": 22.009013250089,
+  "longitude": 120.747474708903,
+  "score": 9.4,
+  "review_count": 18,
+  "description": "Senya Hotel 位於恆春，設有共用休息室和 WiFi（免費），距離墾丁大街 10 公里，距離貓鼻頭公園 12 公里。 Senya Hotel 距離四重溪溫泉 14 公里，距離船帆石 14 公里。高雄國際機場距離住宿 90 公里。",
+  "amenities": [
+    "免費停車",
+    "免費無線網路",
+    "禁菸客房",
+    "私人衛浴",
+    "停車場",
+    "電梯",
+    "咖啡店（館內）",
+    "公共休息區／電視區",
+    "滅火器",
+    "住宿外設有監視器",
+    "公共區域設有監視器",
+    "偵煙探測器",
+    "房卡進出",
+    "鑰匙進出",
+    "空調",
+    "全面禁菸",
+    "中文"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "hotel_id": "11454263",
+  "name": "墾丁堡雅1號 電梯包棟民宿",
+  "url": "https://www.booking.com/hotel/tw/ken-ding-bao-ya-1hao-heng-chun-zhen.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "恆春No.1, Ally 35, Lane 183, Shengbei Road",
+    "locality": "No.1, Ally 35, Lane 183, Shengbei Road",
+    "region": "屏東縣",
+    "country": "臺灣",
+    "postal_code": "946"
+  },
+  "latitude": 22.012882150645524,
+  "longitude": 120.74392250505794,
+  "score": 9.4,
+  "review_count": 6,
+  "description": "墾丁堡雅1號電梯包棟民宿位於恆春，靠近恆春古城南門和恆春古城北門，提供 WiFi（免費）和免費私人停車位。 部分房型有陽台和／或戶外休息區。 墾丁堡雅1號電梯包棟民宿提供露台和共用休息室。 這間住宿距離墾丁大街 11 公里，距離貓鼻頭公園 13 公里。高雄國際機場距離住宿 90 公里。",
+  "amenities": [
+    "免費停車",
+    "免費無線網路",
+    "家庭房",
+    "禁菸客房",
+    "私人衛浴",
+    "室外傢俱",
+    "陽光露台",
+    "露台",
+    "卡拉 OK",
+    "公共休息區／電視區",
+    "滅火器",
+    "住宿外設有監視器",
+    "公共區域設有監視器",
+    "鑰匙進出",
+    "吸菸區",
+    "空調",
+    "全面禁菸",
+    "暖氣",
+    "電梯",
+    "中文"
+  ]
+}

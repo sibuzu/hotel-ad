@@ -1,0 +1,28 @@
+{
+  "hotel_id": "13357734",
+  "name": "蒲公英的旅行民宿",
+  "url": "https://www.booking.com/hotel/tw/pu-gong-ying-de-lu-xing.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "吉安中興路308號",
+    "locality": "中興路308號",
+    "region": "花蓮縣",
+    "country": "臺灣",
+    "postal_code": "973"
+  },
+  "latitude": 23.9737101,
+  "longitude": 121.5654135,
+  "score": 10.0,
+  "review_count": 1,
+  "description": "Dandelion's Travel Homestay 位在花蓮縣的吉安，靠近吉安慶修院，提供 WiFi（免費）和免費私人停車位。 Dandelion's Travel Homestay 距離松園別館 6.4 公里，距離鯉魚潭 12 公里。花蓮機場距離住宿 7 公里。",
+  "amenities": [
+    "免費停車",
+    "免費無線網路",
+    "私人衛浴",
+    "停車場",
+    "私人停車場",
+    "空調",
+    "全面禁菸",
+    "暖氣"
+  ]
+}

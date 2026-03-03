@@ -1,0 +1,31 @@
+{
+  "hotel_id": "11045909",
+  "name": "Here Hotel 宅這兒私宅-墾丁A宅",
+  "url": "https://www.booking.com/hotel/tw/here-b-amp-bzhai-zhe-er-si-zhai-ken-ding-bzhai.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "恆春墾丁路204",
+    "locality": "204 墾丁路",
+    "region": "屏東縣",
+    "country": "臺灣",
+    "postal_code": "946"
+  },
+  "latitude": 21.9450813,
+  "longitude": 120.7987902,
+  "score": 9.3,
+  "review_count": 24,
+  "description": "Here Hotel 宅這兒私宅-墾丁A宅位置很方便，位於恆春，設有露台和 WiFi（免費），距離大灣海灘、墾丁大街和大尖山僅有很短的路程。 Here Hotel 宅這兒私宅-墾丁A宅距離船帆石 3.4 公里，距離鵝鑾鼻燈塔 8.3 公里。高雄國際機場距離住宿 100 公里。",
+  "amenities": [
+    "免費停車",
+    "免費無線網路",
+    "禁菸客房",
+    "海濱",
+    "私人衛浴",
+    "停車場",
+    "海灘",
+    "露台",
+    "空調",
+    "全面禁菸",
+    "中文"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "hotel_id": "13496930",
+  "name": "小五民宿",
+  "url": "https://www.booking.com/hotel/tw/xiao-wu-min-su.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "鹿港No. 140, Guocuo Lane, Guocuo Village",
+    "locality": "No. 140, Guocuo Lane, Guocuo Village",
+    "region": "彰化縣",
+    "country": "臺灣",
+    "postal_code": "505"
+  },
+  "latitude": 24.0618924,
+  "longitude": 120.4330616,
+  "score": 9.6,
+  "review_count": 26,
+  "description": "小五民宿位於鹿港，提供附空調和 WiFi（免費）的住宿，距離大慶火車站 28 公里。 小五民宿設有附淋浴設施的私人衛浴，並提供平面電視、免費盥洗用品和吹風機。 這間住宿距離台中火車站 32 公里，距離逢甲夜市 32 公里。臺中國際機場距離住宿 34 公里。",
+  "amenities": [
+    "免費無線網路",
+    "衛生紙",
+    "毛巾",
+    "浴缸或淋浴",
+    "拖鞋",
+    "私人衛浴",
+    "廁所",
+    "免費盥洗用品",
+    "吹風機",
+    "淋浴間",
+    "床單",
+    "電熱水壺",
+    "平面電視",
+    "空調",
+    "全面禁菸",
+    "暖氣",
+    "中文"
+  ]
+}

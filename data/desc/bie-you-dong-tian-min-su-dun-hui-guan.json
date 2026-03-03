@@ -1,0 +1,34 @@
+{
+  "hotel_id": "12030244",
+  "name": "別有洞天包棟民宿敦惠館",
+  "url": "https://www.booking.com/hotel/tw/bie-you-dong-tian-min-su-dun-hui-guan.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "台東市No. 90, Alley 21, Lane 200, Section",
+    "locality": "No. 90, Alley 21, Lane 200, Section",
+    "region": "台東縣",
+    "country": "臺灣",
+    "postal_code": "950"
+  },
+  "latitude": 22.7907196,
+  "longitude": 121.1283569,
+  "score": 10.0,
+  "review_count": 1,
+  "description": "別有洞天包棟民宿敦惠館位於台東市，設有陽台，距離 Taitung Station 僅不到 1 公里，距離卑南遺址 1.3 公里。這間空調住宿距離 Taitung Night Market 4.9 公里，為住客提供 WiFi（免費），館內提供私人停車位。 這間民宿可直達露台，有 4 間獨立臥室和設備齊全的廚房。住宿提供平面電視。 別有洞天包棟民宿敦惠館距離台東美術館 4.1 公里，距離台東故事館 4.7 公里。台東機場距離住宿 4 公里。",
+  "amenities": [
+    "免費停車",
+    "免費無線網路",
+    "停車場",
+    "陽台",
+    "空調",
+    "平面電視",
+    "景觀",
+    "廚房",
+    "露臺",
+    "私人停車場",
+    "露台",
+    "全面禁菸",
+    "英語",
+    "中文"
+  ]
+}

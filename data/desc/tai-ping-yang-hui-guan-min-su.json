@@ -1,0 +1,28 @@
+{
+  "hotel_id": "11149227",
+  "name": "花蓮太平洋會館民宿",
+  "url": "https://www.booking.com/hotel/tw/tai-ping-yang-hui-guan-min-su.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "吉安No. 43, Lane 251, Section 1, Nanbin Road, No. 22, Yanan Village",
+    "locality": "No. 43, Lane 251, Section 1, Nanbin Road, No. 22, Yanan Village",
+    "region": "花蓮縣",
+    "country": "臺灣",
+    "postal_code": "973"
+  },
+  "latitude": 23.950157465563,
+  "longitude": 121.601768310637,
+  "score": 9.1,
+  "review_count": 24,
+  "description": "花蓮太平洋會館民宿位在吉安，距離松園別館 5.2 公里，距離鯉魚潭 14 公里，提供 WiFi（免費）。住宿設有附露台的花園，開放住客使用。 部分房型有用餐區和／或陽台。 花蓮太平洋會館民宿距離太魯閣國家公園 42 公里，距離花蓮阿美文化村不到 1 公里。花蓮機場距離住宿 9 公里。",
+  "amenities": [
+    "免費停車",
+    "免費無線網路",
+    "私人衛浴",
+    "停車場",
+    "露台",
+    "花園",
+    "空調",
+    "全面禁菸"
+  ]
+}

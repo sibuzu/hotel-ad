@@ -1,0 +1,29 @@
+{
+  "hotel_id": "11775268",
+  "name": "莊稼熟了三館-池上包棟民宿",
+  "url": "https://www.booking.com/hotel/tw/zhuang-jia-shou-liao-san-guan-bao-dong-du-jia-wu.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "池上鄉No. 1-8, 1st Neighborhood, Wan An",
+    "locality": "No. 1-8, 1st Neighborhood, Wan An",
+    "region": "台東縣",
+    "country": "臺灣",
+    "postal_code": "958"
+  },
+  "latitude": 23.09596118072527,
+  "longitude": 121.21994650896613,
+  "score": 9.1,
+  "review_count": 25,
+  "description": "莊稼熟了三館-池上包棟民宿位在池上鄉，設有花園和露台，距離伯朗大道 700 公尺，距離池上站 3.9 公里。住宿全館提供 WiFi（免費），館內提供私人停車位。 莊稼熟了三館-池上包棟民宿的住客可以享用素食早餐。 這間住宿距離布農族文物館 7 公里，距離關山天后宮 11 公里。台東機場距離住宿 49 公里。",
+  "amenities": [
+    "免費停車",
+    "免費無線網路",
+    "早餐",
+    "私人衛浴",
+    "露台",
+    "花園",
+    "空調",
+    "全面禁菸",
+    "中文"
+  ]
+}

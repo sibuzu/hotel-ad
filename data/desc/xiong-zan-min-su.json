@@ -1,0 +1,33 @@
+{
+  "hotel_id": "12860278",
+  "name": "熊讚民宿",
+  "url": "https://www.booking.com/hotel/tw/xiong-zan-min-su.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "玉里鎮忠孝路89號",
+    "locality": "忠孝路89號",
+    "region": "花蓮縣",
+    "country": "臺灣",
+    "postal_code": "981"
+  },
+  "latitude": 23.3242513,
+  "longitude": 121.3215256,
+  "score": 9.4,
+  "review_count": 21,
+  "description": "Bear&Best Homestay 位在玉里鎮，設有露台和 WiFi（免費），距離瑞穗火車站 25 公里，距離池上站 29 公里。 部分房型有有線頻道平面電視、設備齊全且附冰箱的簡易廚房，以及附淋浴設施和免費盥洗用品的私人衛浴。 Bear&Best Homestay 距離伯朗大道 31 公里，距離富源國家森林遊樂區 35 公里。台東機場距離住宿 78 公里。",
+  "amenities": [
+    "免費停車",
+    "禁菸客房",
+    "免費無線網路",
+    "私人衛浴",
+    "露台",
+    "接駁服務",
+    "滅火器",
+    "偵煙探測器",
+    "空調",
+    "全面禁菸",
+    "暖氣",
+    "英語",
+    "中文"
+  ]
+}

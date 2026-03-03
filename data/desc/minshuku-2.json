@@ -1,0 +1,40 @@
+{
+  "hotel_id": "11603045",
+  "name": "Minshuku 2 by Tiny Away",
+  "url": "https://www.booking.com/hotel/tw/minshuku-2.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "苗栗市Land No. 0406-12, Zhentou Section,",
+    "locality": "Land No. 0406-12, Zhentou Section",
+    "region": "苗栗縣",
+    "country": "臺灣",
+    "postal_code": "357"
+  },
+  "latitude": 24.485074704980573,
+  "longitude": 120.70022432208043,
+  "score": 9.0,
+  "review_count": 13,
+  "description": "Minshuku 2 by Tiny Away 位於苗栗市，距離 Tai'an Hot Spring 36 公里。 這間空調度假屋有 1 間獨立臥室，廚房設備齊全，且附冰箱和微波爐，以及 1 間衛浴。這間度假屋提供毛巾和寢具。 臺中國際機場距離住宿 40 公里。",
+  "amenities": [
+    "免費停車",
+    "私人衛浴",
+    "停車場",
+    "空調",
+    "廚房",
+    "爐台",
+    "廚房用具",
+    "電熱水壺",
+    "微波爐",
+    "冰箱",
+    "床單",
+    "毛巾",
+    "吹風機",
+    "吊衣架",
+    "私人入口",
+    "燒烤架",
+    "茶／咖啡沖泡設備",
+    "全面禁菸",
+    "暖氣",
+    "英語"
+  ]
+}

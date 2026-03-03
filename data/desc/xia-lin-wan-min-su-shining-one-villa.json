@@ -1,0 +1,33 @@
+{
+  "hotel_id": "10264711",
+  "name": "墾丁夏林灣民宿 包棟Villa-停車場-烤肉-近墾丁大街-大灣沙灘",
+  "url": "https://www.booking.com/hotel/tw/xia-lin-wan-min-su-shining-one-villa.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "墾丁No. 330-68, Kending Road",
+    "locality": "No. 330-68, Kending Road",
+    "region": "屏東縣",
+    "country": "臺灣",
+    "postal_code": "946"
+  },
+  "latitude": 21.95019958907,
+  "longitude": 120.788124743599,
+  "score": 9.2,
+  "review_count": 7,
+  "description": "墾丁夏林灣民宿包棟Villa-停車場-烤肉-近墾丁大街-大灣沙灘位在墾丁，距離墾丁海灘 1.2 公里，距離墾丁大街 1.2 公里，提供 WiFi（免費）以及附露台的花園，享有山景。 部分房型有空調，設有陽台以及休息區和／或戶外休息區。 墾丁夏林灣民宿包棟Villa-停車場-烤肉-近墾丁大街-大灣沙灘距離船帆石 5.1 公里，距離鵝鑾鼻燈塔 10 公里。高雄國際機場距離住宿 100 公里。",
+  "amenities": [
+    "免費停車",
+    "家庭房",
+    "免費無線網路",
+    "禁菸客房",
+    "私人衛浴",
+    "停車場",
+    "可攜帶寵物",
+    "露台",
+    "花園",
+    "空調",
+    "全面禁菸",
+    "英語",
+    "中文"
+  ]
+}

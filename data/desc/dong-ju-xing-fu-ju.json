@@ -1,0 +1,39 @@
+{
+  "hotel_id": "10041554",
+  "name": "東莒幸福居民宿",
+  "url": "https://www.booking.com/hotel/tw/dong-ju-xing-fu-ju.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "莒光鄉大坪村106-1號",
+    "locality": "大坪村106-1號",
+    "region": "福建",
+    "country": "臺灣",
+    "postal_code": "211"
+  },
+  "latitude": 25.952230524903,
+  "longitude": 119.977721322306,
+  "score": 9.5,
+  "review_count": 36,
+  "description": "Happy Inn 位在莒光鄉，提供 WiFi（免費），開放花園供住客使用。 所有房型附空調，均設有私人衛浴、平面電視、設備齊全的廚房和陽台。",
+  "amenities": [
+    "禁菸客房",
+    "免費停車",
+    "免費無線網路",
+    "家庭房",
+    "早餐",
+    "私人衛浴",
+    "停車場",
+    "陽台",
+    "空調",
+    "平面電視",
+    "景觀",
+    "花園景",
+    "花園",
+    "廚房用具",
+    "廚房",
+    "一氧化碳偵測器",
+    "全面禁菸",
+    "暖氣",
+    "中文"
+  ]
+}

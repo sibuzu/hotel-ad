@@ -1,0 +1,27 @@
+{
+  "hotel_id": "12220392",
+  "name": "哩賀佳住",
+  "url": "https://www.booking.com/hotel/tw/li-he-jia-zhu-zhong-xi-qu.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "台南中西區美學街88號",
+    "locality": "美學街88號",
+    "region": "台南地區",
+    "country": "臺灣",
+    "postal_code": "700"
+  },
+  "latitude": 22.990953073978,
+  "longitude": 120.189138753685,
+  "score": 9.3,
+  "review_count": 68,
+  "description": "Lihe Jiazhu 位置超讚，位於台南的中西區，距離赤崁樓 2.3 公里，距離內門紫竹寺 35 公里，距離旗山老街 42 公里。這間住宿距離高雄覆鼎金保安宮 44 公里，距離義大世界 45 公里，距離瑞豐夜市 46 公里。這間住宿全面禁菸，距離台南孔廟 2 公里。 住宿提供所有住客 WiFi（免費）。部分客房有陽台。 Lihe Jiazhu 距離左營車站 46 公里，距離蓮池潭 46 公里。台南機場距離住宿 9 公里。",
+  "amenities": [
+    "免費無線網路",
+    "家庭房",
+    "禁菸客房",
+    "可提供發票",
+    "空調",
+    "全面禁菸",
+    "中文"
+  ]
+}

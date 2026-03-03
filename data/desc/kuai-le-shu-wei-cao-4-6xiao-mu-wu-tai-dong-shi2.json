@@ -1,0 +1,36 @@
+{
+  "hotel_id": "11282317",
+  "name": "快樂鼠樓中樓4-6人房",
+  "url": "https://www.booking.com/hotel/tw/kuai-le-shu-wei-cao-4-6xiao-mu-wu-tai-dong-shi2.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "台東市No. 15, Lane 62, Zhejiang Road",
+    "locality": "No. 15, Lane 62, Zhejiang Road",
+    "region": "台東縣",
+    "country": "臺灣",
+    "postal_code": "950"
+  },
+  "latitude": 22.7601953,
+  "longitude": 121.149911,
+  "score": 9.0,
+  "review_count": 2,
+  "description": "快樂鼠樓中樓4-6人房位於台東市，距離海濱公園海灘（Seaside Park Beach） 2.2 公里，距離 Taitung Night Market 700 公尺，提供空調住宿。住宿設有附露台的花園，開放住客使用。館內提供私人停車位。 住宿提供冰箱和電熱水壺。 這間住宿提供自助式、美式或亞洲風味早餐。 快樂鼠樓中樓4-6人房的住客可以使用桑拿。 這間住宿附近的人氣景點包括台東美術館、台東故事館和鐵花村音樂聚落。台東機場距離住宿 5 公里。",
+  "amenities": [
+    "免費停車",
+    "酒吧",
+    "早餐",
+    "衛生紙",
+    "私人衛浴",
+    "淋浴間",
+    "床單",
+    "露台",
+    "花園",
+    "餐桌",
+    "電熱水壺",
+    "冰箱",
+    "空調",
+    "全面禁菸",
+    "桑拿",
+    "英語"
+  ]
+}

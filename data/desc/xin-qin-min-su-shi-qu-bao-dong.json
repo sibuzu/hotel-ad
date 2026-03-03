@@ -1,0 +1,28 @@
+{
+  "hotel_id": "11032248",
+  "name": "心琴獨棟包棟民宿",
+  "url": "https://www.booking.com/hotel/tw/xin-qin-min-su-shi-qu-bao-dong.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "Pu-pien金城鎮浯江街9巷8號",
+    "locality": "金城鎮浯江街9巷8號",
+    "region": "金門縣",
+    "country": "臺灣",
+    "postal_code": "893"
+  },
+  "latitude": 24.43311381724,
+  "longitude": 118.317717460487,
+  "score": null,
+  "review_count": null,
+  "description": "心琴獨棟包棟民宿位於 Pu-pien，享有園景，提供 WiFi（免費），距離清金門鎮總兵署僅 200 公尺，距離莒光樓 1.5 公里。這間度假屋距離國立金門大學 2.2 公里，距離金門老街 1.8 公里。 這間空調度假屋設有 3 間臥室、平面電視和簡易廚房。 心琴獨棟包棟民宿距離文台寶塔 2.8 公里，距離建功嶼 3.3 公里。金門尚義機場距離住宿 4 公里。",
+  "amenities": [
+    "免費無線網路",
+    "洗衣機",
+    "簡易廚房",
+    "平面電視",
+    "暖氣",
+    "花園景",
+    "空調",
+    "全面禁菸"
+  ]
+}

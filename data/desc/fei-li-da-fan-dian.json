@@ -1,0 +1,28 @@
+{
+  "hotel_id": "13643514",
+  "name": "翡秝大飯店",
+  "url": "https://www.booking.com/hotel/tw/fei-li-da-fan-dian.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "卑南鄉No. 252, Binlang Road, Neighborhood 7, Binlang Village,",
+    "locality": "No. 252, Binlang Road, Neighborhood 7, Binlang Village",
+    "region": "台東縣",
+    "country": "臺灣",
+    "postal_code": "954"
+  },
+  "latitude": 22.8144719,
+  "longitude": 121.0890075,
+  "score": 9.6,
+  "review_count": 14,
+  "description": "翡秝大飯店位在卑南鄉，設有花園、共用休息室、餐廳以及全館 WiFi（免費）。這間住宿距離 Taitung Night Market 9.2 公里，距離卑南遺址 4.6 公里，距離 Taitung Station 5.8 公里。住宿有 24 小時接待櫃檯、旅遊諮詢台服務和行李寄放服務。 翡秝大飯店的客房均提供平面電視、空調以及備有沖洗座和吹風機的私人衛浴。部分客房有露台。所有客房皆有書桌和電熱水壺。 這間住宿提供自助式或亞洲風味早餐。 翡秝大飯店距離康樂火車站 7 公里，距離國立臺灣史前文化博物館 7.3 公里。台東機場距離住宿 7 公里。",
+  "amenities": [
+    "禁菸客房",
+    "無障礙設施",
+    "免費停車",
+    "餐廳",
+    "免費無線網路",
+    "家庭房",
+    "所有客房都有咖啡／沏茶設施",
+    "早餐"
+  ]
+}

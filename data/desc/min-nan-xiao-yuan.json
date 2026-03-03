@@ -1,0 +1,26 @@
+{
+  "hotel_id": "12734882",
+  "name": "閩南小院",
+  "url": "https://www.booking.com/hotel/tw/min-nan-xiao-yuan.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "Hu-hsia湖下79號",
+    "locality": "湖下79號",
+    "region": "金門縣",
+    "country": "臺灣",
+    "postal_code": "892"
+  },
+  "latitude": 24.456354742984,
+  "longitude": 118.30646311539,
+  "score": 10.0,
+  "review_count": 13,
+  "description": "Minnan Homestay 位於 Hu-hsia，設有露台和 WiFi（免費），距離慈湖 1.3 公里，距離國立金門大學 3.3 公里。 Minnan Homestay 距離清金門鎮總兵署 3.4 公里，距離莒光樓 4.1 公里。金門尚義機場距離住宿 7 公里。",
+  "amenities": [
+    "免費停車",
+    "免費無線網路",
+    "停車場",
+    "露台",
+    "空調",
+    "全面禁菸"
+  ]
+}

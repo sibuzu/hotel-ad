@@ -1,0 +1,39 @@
+{
+  "hotel_id": "10734703",
+  "name": "嶼南轉勾灣民宿",
+  "url": "https://www.booking.com/hotel/tw/yu-nan-zhuan-gou-wan-min-su.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "馬公市鎖港里1932之1號",
+    "locality": "鎖港里1932之1號",
+    "region": "澎湖縣",
+    "country": "臺灣",
+    "postal_code": "880"
+  },
+  "latitude": 23.524430828881002,
+  "longitude": 119.596710264488,
+  "score": 9.5,
+  "review_count": 67,
+  "description": "South of Penghu Homestay 位在馬公市，設有露台和 WiFi（免費），距離山水沙灘 1.8 公里，距離青灣仙人掌公園 5.2 公里。 所有房型都有陽台、空調、平面電視，以及私人衛浴，並提供淋浴設施和吹風機。 South of Penghu Homestay 距離澎湖生活博物館 7.5 公里，距離風櫃洞 7.7 公里。澎湖機場距離住宿 6 公里。",
+  "amenities": [
+    "免費無線網路",
+    "家庭房",
+    "免費停車",
+    "禁菸客房",
+    "衛生紙",
+    "毛巾",
+    "私人衛浴",
+    "廁所",
+    "吹風機",
+    "淋浴間",
+    "床單",
+    "陽台",
+    "露台",
+    "冰箱",
+    "吊衣架",
+    "平面電視",
+    "空調",
+    "全面禁菸",
+    "中文"
+  ]
+}

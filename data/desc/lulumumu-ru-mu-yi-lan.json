@@ -1,0 +1,32 @@
+{
+  "hotel_id": "13490208",
+  "name": "宜蘭入木Lulumumu",
+  "url": "https://www.booking.com/hotel/tw/lulumumu-ru-mu-yi-lan.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "Shuan-anNo. 5, Ln. 79, De'an Rd.,",
+    "locality": "No. 5, Ln. 79, De'an Rd.",
+    "region": "宜蘭縣",
+    "country": "臺灣",
+    "postal_code": "269"
+  },
+  "latitude": 24.6489544,
+  "longitude": 121.7399161,
+  "score": 9.5,
+  "review_count": 2,
+  "description": "宜蘭入木Lulumumu 位於 Shuan-an，距離羅東車站 5.7 公里，距離礁溪火車站 23 公里，設有陽台和 WiFi（免費）。 這間空調度假屋可直達露台，有 2 間臥室和設備齊全的廚房。住宿提供平面電視。 台北松山機場距離住宿 63 公里。",
+  "amenities": [
+    "禁菸客房",
+    "免費無線網路",
+    "廚房",
+    "簡易廚房",
+    "平面電視",
+    "暖氣",
+    "陽台",
+    "露台",
+    "迷你吧",
+    "空調",
+    "全面禁菸",
+    "英語"
+  ]
+}

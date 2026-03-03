@@ -1,0 +1,40 @@
+{
+  "hotel_id": "12380266",
+  "name": "金太陽民宿",
+  "url": "https://www.booking.com/hotel/tw/jin-tai-yang-min-su.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "小琉球相埔路102號",
+    "locality": "相埔路102號",
+    "region": "",
+    "country": "臺灣",
+    "postal_code": "929"
+  },
+  "latitude": 22.3472578,
+  "longitude": 120.3707256,
+  "score": 9.1,
+  "review_count": 98,
+  "description": "Golden Sun B&B 位於小琉球，提供附空調和 WiFi（免費）的住宿，距離美人海灘不到 1 公里。 Golden Sun B&B 設有附淋浴設施的私人衛浴，並提供平面電視、免費盥洗用品和吹風機。 這間住宿距離蛤板灣沙灘 1.7 公里，距離中澳海灘（Zhongao Beach） 2.1 公里。",
+  "amenities": [
+    "免費無線網路",
+    "免費停車",
+    "衛生紙",
+    "毛巾",
+    "浴缸或淋浴",
+    "私人衛浴",
+    "廁所",
+    "免費盥洗用品",
+    "吹風機",
+    "淋浴間",
+    "床單",
+    "吊衣架",
+    "用餐區",
+    "平面電視",
+    "有線頻道",
+    "衛星頻道",
+    "空調",
+    "全面禁菸",
+    "英語",
+    "中文"
+  ]
+}

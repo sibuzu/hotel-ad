@@ -1,0 +1,30 @@
+{
+  "hotel_id": "9882548",
+  "name": "序室 Narrative",
+  "url": "https://www.booking.com/hotel/tw/xu-shi.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "金湖鎮No.111, Cyonglin",
+    "locality": "No.111, Cyonglin",
+    "region": "金門縣",
+    "country": "臺灣",
+    "postal_code": "891"
+  },
+  "latitude": 24.454082348004,
+  "longitude": 118.374935602751,
+  "score": 9.3,
+  "review_count": 20,
+  "description": "序室 Narrative 位於金湖鎮，距離太武山風景區 3.9 公里，距離金門國家公園 5.3 公里，提供 WiFi（免費），開放花園供住客使用。 序室 Narrative 距離金門老街 5.5 公里，距離國立金門大學 6.2 公里。最近的機場是金門尚義機場，距離這間住宿 3 公里。",
+  "amenities": [
+    "免費無線網路",
+    "免費停車",
+    "私人衛浴",
+    "停車場",
+    "花園",
+    "空調",
+    "全面禁菸",
+    "暖氣",
+    "英語",
+    "中文"
+  ]
+}

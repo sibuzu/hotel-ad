@@ -1,0 +1,29 @@
+{
+  "hotel_id": "12465244",
+  "name": "盛夏的軌跡二館",
+  "url": "https://www.booking.com/hotel/tw/sheng-xia-de-gui-ji-er-guan.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "光復鄉佛祖街8巷3之2號",
+    "locality": "佛祖街8巷3之2號",
+    "region": "花蓮縣",
+    "country": "臺灣",
+    "postal_code": "976"
+  },
+  "latitude": 23.6632745,
+  "longitude": 121.4330087,
+  "score": 9.6,
+  "review_count": 6,
+  "description": "Summer Trail B&B , Hall 2 距離鯉魚潭 37 公里，提供 WiFi（免費）和免費私人停車位。 住客還可以在花園內放鬆身心。 Summer Trail B&B , Hall 2 距離松園別館 47 公里，距離大農大富平地森林園區 8.4 公里。花蓮機場距離住宿 51 公里。",
+  "amenities": [
+    "免費無線網路",
+    "免費停車",
+    "私人衛浴",
+    "停車場",
+    "私人停車場",
+    "花園",
+    "空調",
+    "全面禁菸",
+    "中文"
+  ]
+}

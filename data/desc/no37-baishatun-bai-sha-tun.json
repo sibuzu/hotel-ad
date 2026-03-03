@@ -1,0 +1,38 @@
+{
+  "hotel_id": "13436372",
+  "name": "No37 BAISHATUN旅處",
+  "url": "https://www.booking.com/hotel/tw/no37-baishatun-bai-sha-tun.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "通霄鎮No. 37, Lane 106, Futai Road,",
+    "locality": "No. 37, Lane 106, Futai Road",
+    "region": "苗栗縣",
+    "country": "臺灣",
+    "postal_code": "357"
+  },
+  "latitude": 24.5623916724955,
+  "longitude": 120.712866764222,
+  "score": 9.2,
+  "review_count": 115,
+  "description": "舒適住宿: No37 BAISHATUN旅處位於通霄，提供帶露台的民宿，並設有免費 WiFi。住客可享受空調、附免費盥洗用品的私人浴室、淋浴設施和電視。 便利設施: 該住宿設有陽台、用餐區和餐桌。提供免費停車場，並為住客準備拖鞋，讓您更加舒適。 當地景點: 台中國際機場距離此處 46 公里，泰安溫泉則位於民宿 42 公里處。周邊地區有多條健行步道，為戶外愛好者提供探索機會。",
+  "amenities": [
+    "禁菸客房",
+    "免費停車",
+    "免費無線網路",
+    "衛生紙",
+    "毛巾",
+    "私人衛浴",
+    "廁所",
+    "免費盥洗用品",
+    "吹風機",
+    "淋浴間",
+    "床單",
+    "露台",
+    "平面電視",
+    "空調",
+    "全面禁菸",
+    "暖氣",
+    "日語",
+    "中文"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "hotel_id": "12005518",
+  "name": "香艸天空",
+  "url": "https://www.booking.com/hotel/tw/xiang-cao-tian-kong-min-su.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "恆春No.10, Lane 668, Henggong Road",
+    "locality": "No.10, Lane 668, Henggong Road",
+    "region": "屏東縣",
+    "country": "臺灣",
+    "postal_code": "946"
+  },
+  "latitude": 22.0009214,
+  "longitude": 120.7404653,
+  "score": 9.7,
+  "review_count": 3,
+  "description": "香艸天空距離墾丁大街 10 公里，有共用休息室和烤肉設備，為了旅客的方便還提供共用廚房。住宿全館提供 WiFi（免費）。 香艸天空距離貓鼻頭公園 11 公里，距離船帆石 13 公里。高雄國際機場距離住宿 91 公里。",
+  "amenities": [
+    "免費無線網路",
+    "私人衛浴",
+    "燒烤設施",
+    "電梯",
+    "公共廚房",
+    "公共休息區／電視區",
+    "住宿外設有監視器",
+    "公共區域設有監視器",
+    "房卡進出",
+    "中文"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "hotel_id": "13679493",
+  "name": "想念民宿",
+  "url": "https://www.booking.com/hotel/tw/xiang-nian-min-su.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "台東市志航路一段477巷31號",
+    "locality": "志航路一段477巷31號",
+    "region": "台東縣",
+    "country": "臺灣",
+    "postal_code": "950"
+  },
+  "latitude": 22.7871606,
+  "longitude": 121.1296615,
+  "score": 9.5,
+  "review_count": 6,
+  "description": "Yearning Homestay 位於台東市，距離 Taitung Station 1.4 公里，距離卑南遺址 1.8 公里。這間住宿距離台東美術館約 3.6 公里，距離台東故事館約 4.3 公里，距離臺東森林公園約 4.4 公里。這間住宿全面禁菸，距離 Taitung Night Market 4.5 公里。 Yearning Homestay 的客房均備有電熱水壺。這間住宿的所有客房均提供平面電視、空調以及備有淋浴設施和免費盥洗用品的私人衛浴。部分客房有陽台。 Yearning Homestay 的每間客房都有寢具和毛巾。 Yearning Homestay 距離 Liyushan Park 4.5 公里，距離武安宮 4.5 公里。台東機場距離住宿 4 公里。",
+  "amenities": [
+    "免費停車",
+    "家庭房",
+    "禁菸客房",
+    "所有客房都有咖啡／沏茶設施",
+    "私人衛浴",
+    "停車場",
+    "空調",
+    "平面電視",
+    "淋浴間",
+    "私人停車場",
+    "衛生紙",
+    "毛巾",
+    "拖鞋",
+    "廁所",
+    "免費盥洗用品",
+    "吹風機",
+    "床單",
+    "電熱水壺",
+    "冰箱",
+    "用餐區",
+    "茶／咖啡沖泡設備",
+    "全面禁菸",
+    "英語"
+  ]
+}

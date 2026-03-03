@@ -1,0 +1,31 @@
+{
+  "hotel_id": "12599577",
+  "name": "宜蘭象彎彎民宿",
+  "url": "https://www.booking.com/hotel/tw/yi-lan-xiang-wan-wan-bao-dong-min-su-dong-shan-xiang.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "冬山鄉 No. 26, Lane 380, Guanghua 1st Road",
+    "locality": "No. 26, Lane 380, Guanghua 1st Road",
+    "region": "宜蘭縣",
+    "country": "臺灣",
+    "postal_code": "269"
+  },
+  "latitude": 24.6831490613642,
+  "longitude": 121.728212990399,
+  "score": 9.0,
+  "review_count": 2,
+  "description": "宜蘭象彎彎民宿距離羅東車站 5.9 公里，提供 WiFi（免費）和免費私人停車位。 宜蘭象彎彎民宿提供露台。 這間住宿距離礁溪火車站 22 公里。台北松山機場距離住宿 62 公里。",
+  "amenities": [
+    "游泳池",
+    "免費停車",
+    "免費無線網路",
+    "私人衛浴",
+    "停車場",
+    "可攜帶寵物",
+    "私人停車場",
+    "露台",
+    "空調",
+    "全面禁菸",
+    "英語"
+  ]
+}

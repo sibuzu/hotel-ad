@@ -1,0 +1,41 @@
+{
+  "hotel_id": "13372620",
+  "name": "有間書屋 BookstoreAround Inn",
+  "url": "https://www.booking.com/hotel/tw/you-jian-shu-dian-bookstore-inn-mei-nong-qu.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "美濃區中華路103號",
+    "locality": "中華路103號",
+    "region": "高雄地區",
+    "country": "臺灣",
+    "postal_code": "843"
+  },
+  "latitude": 22.8693303,
+  "longitude": 120.5833572,
+  "score": 10.0,
+  "review_count": 1,
+  "description": "有間書屋 BookstoreAround Inn 位於美濃區，設有空調客房，距離旗山老街 12 公里，距離內門紫竹寺 17 公里，距離義大世界 33 公里。 有間書屋 BookstoreAround Inn 距離高雄覆鼎金保安宮 42 公里，距離瑞豐夜市 44 公里。台南機場距離住宿 48 公里。",
+  "amenities": [
+    "免費停車",
+    "禁菸客房",
+    "所有客房都有咖啡／沏茶設施",
+    "私人衛浴",
+    "停車場",
+    "空調",
+    "衛生紙",
+    "床單",
+    "衣櫃或衣櫥",
+    "公共廚房",
+    "吊衣架",
+    "茶／咖啡沖泡設備",
+    "滅火器",
+    "住宿外設有監視器",
+    "公共區域設有監視器",
+    "偵煙探測器",
+    "警報器",
+    "一氧化碳偵測器",
+    "全面禁菸",
+    "整間住宿都位在地面層",
+    "中文"
+  ]
+}

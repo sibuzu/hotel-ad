@@ -1,0 +1,34 @@
+{
+  "hotel_id": "13186657",
+  "name": "葉黃宿",
+  "url": "https://www.booking.com/hotel/tw/xie-huang-su-wu-jie-xiang.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "五結鄉二結路357巷19號",
+    "locality": "二結路357巷19號",
+    "region": "宜蘭縣",
+    "country": "臺灣",
+    "postal_code": "268"
+  },
+  "latitude": 24.7095190616906,
+  "longitude": 121.771257978823,
+  "score": 9.1,
+  "review_count": 19,
+  "description": "Ye Wong B&B 位於五結鄉，設有露台，距離礁溪火車站 15 公里。這間空調住宿距離羅東車站 4.3 公里，為住客提供 WiFi（免費），館內提供私人停車位。 這間 Villa 共有 1 間臥室以及 1 間衛浴，設有平面電視。 台北松山機場距離住宿 54 公里。",
+  "amenities": [
+    "免費停車",
+    "免費無線網路",
+    "私人衛浴",
+    "停車場",
+    "陽台",
+    "空調",
+    "可攜帶寵物",
+    "平面電視",
+    "露臺",
+    "私人停車場",
+    "暖氣",
+    "露台",
+    "全面禁菸",
+    "中文"
+  ]
+}

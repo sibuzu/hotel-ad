@@ -1,0 +1,43 @@
+{
+  "hotel_id": "11019232",
+  "name": "梅花民宿-加賀前田包棟民宿 6-30人",
+  "url": "https://www.booking.com/hotel/tw/jia-he-qian-tian-bao-dong-min-su.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "冬山鄉No. 322, Lude 3rd Road, 4th Street, De'an Village,",
+    "locality": "No. 322, Lude 3rd Road, 4th Street, De'an Village",
+    "region": "宜蘭縣",
+    "country": "臺灣",
+    "postal_code": "269"
+  },
+  "latitude": 24.6536381,
+  "longitude": 121.7302551,
+  "score": 10.0,
+  "review_count": 1,
+  "description": "梅花民宿-加賀前田包棟民宿 6-30人位在冬山鄉，設有花園和露台，距離羅東車站 6 公里，距離礁溪火車站 23 公里。這間民宿提供免費私人停車位、共用廚房和 WiFi（免費）。 這間民宿有 8 間獨立臥室、8 間衛浴和起居室。 台北松山機場距離住宿 63 公里。",
+  "amenities": [
+    "免費停車",
+    "家庭房",
+    "免費無線網路",
+    "禁菸客房",
+    "私人衛浴",
+    "停車場",
+    "可攜帶寵物",
+    "野餐區",
+    "燒烤設施",
+    "私人停車場",
+    "室外傢俱",
+    "陽光露台",
+    "露台",
+    "花園",
+    "公共廚房",
+    "休閒娛樂室",
+    "兒童安全門欄",
+    "室內遊戲區",
+    "滅火器",
+    "吸菸區",
+    "空調",
+    "全面禁菸",
+    "中文"
+  ]
+}

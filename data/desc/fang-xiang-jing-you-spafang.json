@@ -1,0 +1,35 @@
+{
+  "hotel_id": "10876561",
+  "name": "芳香精油spa2人房",
+  "url": "https://www.booking.com/hotel/tw/fang-xiang-jing-you-spafang.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "台東市浙江路62巷15",
+    "locality": "15 浙江路62巷",
+    "region": "台東縣",
+    "country": "臺灣",
+    "postal_code": "950"
+  },
+  "latitude": 22.7601953,
+  "longitude": 121.149911,
+  "score": 9.5,
+  "review_count": 4,
+  "description": "芳香精油spa2人房位於台東市，設有桑拿和空調客房，距離海濱公園海灘（Seaside Park Beach） 2.2 公里，距離 Taitung Night Market 700 公尺，距離台東美術館 600 公尺。 住宿提供設備齊全的私人衛浴，附淋浴設施和吹風機。 住客可以在這間住宿的花園內放鬆身心。 芳香精油spa2人房附近的人氣景點包括台東故事館、武安宮和鐵花村音樂聚落。台東機場距離住宿 5 公里。",
+  "amenities": [
+    "酒吧",
+    "私人衛浴",
+    "空調",
+    "桑拿",
+    "淋浴間",
+    "衛生紙",
+    "毛巾",
+    "廁所",
+    "吹風機",
+    "床單",
+    "花園",
+    "餐桌",
+    "冰箱",
+    "全面禁菸",
+    "英語"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "hotel_id": "11683935",
+  "name": "柚柚旅宿",
+  "url": "https://www.booking.com/hotel/tw/you-you-lu-su.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "綠島鄉南寮村漁港1-17號.",
+    "locality": "南寮村漁港1-17號.",
+    "region": "台東縣",
+    "country": "臺灣",
+    "postal_code": "951"
+  },
+  "latitude": 22.656807778802,
+  "longitude": 121.476160416444,
+  "score": 9.5,
+  "review_count": 2,
+  "description": "Yoyu Villa 位於綠島鄉，距離石浪海灘（Shilang Beach） 200 公尺，距離綠島燈塔 3.1 公里，提供 WiFi（免費）以及附露台的花園，享有山景。館內提供私人停車位。 Yoyu Villa 提供美式和素食早餐兩種選擇。 這間住宿距離朝日溫泉 4.7 公里，距離綠島人權文化園區 5.2 公里。",
+  "amenities": [
+    "免費無線網路",
+    "免費停車",
+    "早餐",
+    "私人衛浴",
+    "停車場",
+    "私人停車場",
+    "山景",
+    "露台",
+    "花園",
+    "線上串流影音服務（如 Netflix）",
+    "電視",
+    "空調",
+    "全面禁菸",
+    "中文"
+  ]
+}

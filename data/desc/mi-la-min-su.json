@@ -1,0 +1,29 @@
+{
+  "hotel_id": "9944858",
+  "name": "米拉",
+  "url": "https://www.booking.com/hotel/tw/mi-la-min-su.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "小琉球本福村中山路27號",
+    "locality": "本福村中山路27號",
+    "region": "",
+    "country": "臺灣",
+    "postal_code": "929"
+  },
+  "latitude": 22.345075397831238,
+  "longitude": 120.37533586080727,
+  "score": 10.0,
+  "review_count": 1,
+  "description": "Villa Homestay 提供位於小琉球的住宿，距離美人海灘 1.5 公里，距離中澳海灘（Zhongao Beach） 1.9 公里。住宿全館提供 WiFi（免費）。 Villa Homestay 距離蛤板灣沙灘 2.3 公里。",
+  "amenities": [
+    "免費無線網路",
+    "家庭房",
+    "禁菸客房",
+    "免費停車",
+    "私人衛浴",
+    "停車場",
+    "空調",
+    "全面禁菸",
+    "中文"
+  ]
+}

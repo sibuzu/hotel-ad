@@ -1,0 +1,39 @@
+{
+  "hotel_id": "11556899",
+  "name": "Sky 免搭帳包區露營",
+  "url": "https://www.booking.com/hotel/tw/ying-ying-de-tian-de-kong.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "Li-chuangNo.1-2, Rongguang Lane",
+    "locality": "No.1-2, Rongguang Lane",
+    "region": "南投縣",
+    "country": "臺灣",
+    "postal_code": "546"
+  },
+  "latitude": 24.036698209583697,
+  "longitude": 121.15162142105149,
+  "score": 9.1,
+  "review_count": 40,
+  "description": "Sky 免搭帳包區露營位於 Li-chuang，提供座位區。住宿提供 WiFi（免費），館內提供私人停車位。 臺中國際機場距離住宿 95 公里。",
+  "amenities": [
+    "禁菸客房",
+    "免費停車",
+    "免費無線網路",
+    "家庭房",
+    "私人衛浴",
+    "停車場",
+    "景觀",
+    "淋浴間",
+    "私人停車場",
+    "衛生紙",
+    "毛巾",
+    "床單",
+    "燒烤架",
+    "吊衣架",
+    "休息區",
+    "全面禁菸",
+    "暖氣",
+    "英語",
+    "中文"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "hotel_id": "10061442",
+  "name": "林莊園包棟別墅Skydoorzi Villa",
+  "url": "https://www.booking.com/hotel/tw/lin-zhuang-yuan-du-jia-bie-shu-he-fa-min-su.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "國姓鄉No. 78-2, Zhongxi Lane",
+    "locality": "No. 78-2, Zhongxi Lane",
+    "region": "南投縣",
+    "country": "臺灣",
+    "postal_code": "544"
+  },
+  "latitude": 24.048672452357,
+  "longitude": 120.815475900021,
+  "score": 10.0,
+  "review_count": 2,
+  "description": "林莊園包棟別墅Skydoorzi Villa 位在國姓鄉，距離台中火車站 37 公里，距離國立臺灣美術館 39 公里，提供 WiFi（免費）、空調、花園和共用休息室。這間住宿的住客可以使用戶外休息區和免費私人停車位。 這間 Villa 設有 4 間臥室、5 間衛浴、寢具、毛巾、平面電視、用餐區、設備齊全的廚房，以及享山景的陽台。為了讓您更加方便，住宿可提供額外收費的毛巾和寢具。 林莊園包棟別墅Skydoorzi Villa 提供烤肉設備。 這間住宿距離大慶火車站 41 公里，距離廣三 SOGO 百貨 41 公里。住宿距離臺中國際機場 57 公里，提供付費機場接駁服務。",
+  "amenities": [
+    "禁菸客房",
+    "機場接駁車",
+    "免費停車",
+    "免費高速 WiFi（132 Mbps）",
+    "家庭房",
+    "私人衛浴",
+    "停車場",
+    "陽台",
+    "空調",
+    "可攜帶寵物",
+    "免費無線網路",
+    "平面電視"
+  ]
+}

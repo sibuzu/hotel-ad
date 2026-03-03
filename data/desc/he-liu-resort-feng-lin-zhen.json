@@ -1,0 +1,43 @@
+{
+  "hotel_id": "11205308",
+  "name": "何留 Resort",
+  "url": "https://www.booking.com/hotel/tw/he-liu-resort-feng-lin-zhen.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "Nan-p'ing-li榮開路88號",
+    "locality": "榮開路88號",
+    "region": "花蓮縣",
+    "country": "臺灣",
+    "postal_code": "975"
+  },
+  "latitude": 23.7788229,
+  "longitude": 121.4764172,
+  "score": 9.8,
+  "review_count": 7,
+  "description": "Holiu Resort 位在 Nan-p'ing-li，距離鯉魚潭 21 公里，距離松園別館 31 公里，提供 WiFi（免費）和空調，開放花園供住客使用。 所有房型均提供附淋浴設施、免費盥洗用品和吹風機的私人衛浴。 Holiu Resort 距離豐田文史館 11 公里，距離壽豐站 13 公里。花蓮機場距離住宿 35 公里。",
+  "amenities": [
+    "禁菸客房",
+    "免費停車",
+    "免費無線網路",
+    "私人衛浴",
+    "停車場",
+    "空調",
+    "淋浴間",
+    "私人停車場",
+    "衛生紙",
+    "毛巾",
+    "廁所",
+    "免費盥洗用品",
+    "吹風機",
+    "床單",
+    "花園",
+    "電熱水壺",
+    "冰箱",
+    "床邊插座",
+    "曬衣架",
+    "吊衣架",
+    "全面禁菸",
+    "暖氣",
+    "中文"
+  ]
+}

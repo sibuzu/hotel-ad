@@ -1,0 +1,23 @@
+{
+  "hotel_id": "10450594",
+  "name": "赤崁接古所民宿",
+  "url": "https://www.booking.com/hotel/tw/chi-kan-jie-gu-suo-min-su.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "台南中西區赤嵌街15巷10號",
+    "locality": "赤嵌街15巷10號",
+    "region": "台南地區",
+    "country": "臺灣",
+    "postal_code": "700"
+  },
+  "latitude": 22.997851,
+  "longitude": 120.201864,
+  "score": 9.0,
+  "review_count": 464,
+  "description": "舒適住宿: 台南的赤崁樓（Fort Provintia）提供寬敞的家庭房，配備空調、私人浴室和城市景觀。每間客房都設有用餐區、電視和免費盥洗用品。 基本設施: 住客可享用免費 Wi-Fi、私人和快速入住及退房服務、休息室、共用廚房、戶外座位區和自行車停車場。其他設施包括冰箱和一樓房間。 優越位置: 民宿距離台南機場 5 公里，步行即可抵達赤崁樓，距離台南孔廟 1.3 公里。附近景點包括內門紫竹寺和義大世界（E-Da World）。 住客滿意度: 在客房舒適度、便利位置和寬敞房間方面獲得高度評價。",
+  "amenities": [
+    "免費無線網路",
+    "家庭房",
+    "禁菸客房"
+  ]
+}

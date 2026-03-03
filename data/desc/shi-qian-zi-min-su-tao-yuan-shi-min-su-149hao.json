@@ -1,0 +1,37 @@
+{
+  "hotel_id": "13646663",
+  "name": "石千仔民宿",
+  "url": "https://www.booking.com/hotel/tw/shi-qian-zi-min-su-tao-yuan-shi-min-su-149hao.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "龍潭區清水坑街268號",
+    "locality": "清水坑街268號",
+    "region": "桃園市",
+    "country": "臺灣",
+    "postal_code": "32545"
+  },
+  "latitude": 24.827824,
+  "longitude": 121.2327119,
+  "score": 9.0,
+  "review_count": 9,
+  "description": "Shi Qian Zai Homestay 位於龍潭區，距離中壢火車站 17 公里，距離捷運永寧站 32 公里，提供 WiFi（免費）以及附露台的花園，享有山景。 每個房型都提供附淋浴設施、免費盥洗用品、吹風機和拖鞋的私人衛浴。 Shi Qian Zai Homestay 距離捷運土城站 33 公里，距離南雅夜市 37 公里。台灣桃園國際機場距離住宿 40 公里。",
+  "amenities": [
+    "禁菸客房",
+    "免費無線網路",
+    "私人衛浴",
+    "淋浴間",
+    "衛生紙",
+    "拖鞋",
+    "廁所",
+    "免費盥洗用品",
+    "吹風機",
+    "床單",
+    "露台",
+    "花園",
+    "空調",
+    "全面禁菸",
+    "電風扇",
+    "整間住宿都位在地面層",
+    "中文"
+  ]
+}

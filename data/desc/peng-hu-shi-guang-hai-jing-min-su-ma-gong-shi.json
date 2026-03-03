@@ -1,0 +1,29 @@
+{
+  "hotel_id": "3154294",
+  "name": "澎湖拾光海景民宿",
+  "url": "https://www.booking.com/hotel/tw/peng-hu-shi-guang-hai-jing-min-su-ma-gong-shi.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "馬公市山水里珠江32-38號",
+    "locality": "山水里珠江32-38號",
+    "region": "澎湖縣",
+    "country": "臺灣",
+    "postal_code": "884"
+  },
+  "latitude": 23.515416861734263,
+  "longitude": 119.59394261240959,
+  "score": 9.6,
+  "review_count": 90,
+  "description": "Shi Guang Sea View 位於馬公市，享有市景，設有花園、共用休息室和露台。 Shi Guang Sea View 提供 WiFi 和免費私人停車位。 所有房型都有戶外休息區、空調、平面電視，以及私人衛浴，並提供淋浴設施和免費盥洗用品。住宿提供冰箱和電熱水壺。 這間住宿提供租車服務。住客可以在附近釣魚。 Shi Guang Sea View 距離山水沙灘 600 公尺，距離青灣仙人掌公園 6.4 公里。住宿距離澎湖機場 7 公里，提供免費機場接駁服務。",
+  "amenities": [
+    "機場接駁車（免費）",
+    "免費無線網路",
+    "家庭房",
+    "免費停車",
+    "海濱",
+    "禁菸客房",
+    "客房服務",
+    "所有客房都有咖啡／沏茶設施",
+    "早餐"
+  ]
+}

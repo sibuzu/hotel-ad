@@ -1,0 +1,30 @@
+{
+  "hotel_id": "11912756",
+  "name": "都蘭小星民宿 Dulan Star Guest House",
+  "url": "https://www.booking.com/hotel/tw/du-lan-xiao-xing-min-su.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "東河鄉No. 36, Dulan",
+    "locality": "No. 36, Dulan",
+    "region": "台東縣",
+    "country": "臺灣",
+    "postal_code": "959"
+  },
+  "latitude": 22.871528642671,
+  "longitude": 121.223242732875,
+  "score": 9.6,
+  "review_count": 152,
+  "description": "都蘭小星民宿 Dulan Star Guest House 位在東河鄉，提供 WiFi（免費）和花園，距離鉛橋海灘 1.7 公里，距離 Taitung Night Market 19 公里。 部分房型設有享海景的露台、設備齊全的廚房以及附淋浴設施的私人衛浴。 都蘭小星民宿 Dulan Star Guest House 距離台東加路蘭海岸 10 公里，距離小野柳 12 公里。台東機場距離住宿 23 公里。",
+  "amenities": [
+    "免費無線網路",
+    "禁菸客房",
+    "免費停車",
+    "家庭房",
+    "露台",
+    "花園",
+    "空調",
+    "全面禁菸",
+    "英語",
+    "中文"
+  ]
+}

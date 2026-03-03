@@ -1,0 +1,28 @@
+{
+  "hotel_id": "13336031",
+  "name": "戀海輕旅Ocean Pride Hostel",
+  "url": "https://www.booking.com/hotel/tw/lian-hai-qing-lu.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "小琉球No. 2, Fuxing Road,",
+    "locality": "No. 2, Fuxing Road",
+    "region": "",
+    "country": "臺灣",
+    "postal_code": "929"
+  },
+  "latitude": 22.3426232,
+  "longitude": 120.3657647,
+  "score": 9.0,
+  "review_count": 77,
+  "description": "舒適住宿: 戀海輕旅 Ocean Pride Hostel 位於小琉球，提供最近翻新的家庭房，配備空調、私人浴室和免費 WiFi。每間客房均設有工作桌、沙發和陽台，供住客放鬆休息。 便利設施: 住客可享用免費 WiFi、空調和免費停車場。其他設施包括吹風機、淋浴設備和共用浴室。 絕佳位置: 民宿距離哈巴灣海灘不到 1 公里，周圍環繞著徒步小徑。接待處工作人員會說中文。",
+  "amenities": [
+    "免費無線網路",
+    "家庭房",
+    "禁菸客房",
+    "免費停車",
+    "停車場",
+    "空調",
+    "全面禁菸",
+    "中文"
+  ]
+}

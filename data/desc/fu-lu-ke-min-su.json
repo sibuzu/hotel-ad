@@ -1,0 +1,38 @@
+{
+  "hotel_id": "11329123",
+  "name": "夫魯克民宿",
+  "url": "https://www.booking.com/hotel/tw/fu-lu-ke-min-su.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "金峰鄉嘉蘭3鄰127號",
+    "locality": "嘉蘭3鄰127號",
+    "region": "台東縣",
+    "country": "臺灣",
+    "postal_code": "964"
+  },
+  "latitude": 22.594621793988,
+  "longitude": 120.96140878016,
+  "score": 9.4,
+  "review_count": 16,
+  "description": "Vuluq 提供露台以及附陽台和 WiFi（免費）的空調住宿，距離 Taitung Night Market 29 公里。 住宿供應早餐，提供單點式、亞洲風味和素食三種選擇。 Vuluq 距離知本火車站 19 公里，距離知本國家森林遊樂區 24 公里。台東機場距離住宿 26 公里。",
+  "amenities": [
+    "禁菸客房",
+    "免費無線網路",
+    "早餐",
+    "陽台",
+    "空調",
+    "平面電視",
+    "淋浴間",
+    "衛生紙",
+    "毛巾",
+    "吹風機",
+    "床單",
+    "露台",
+    "曬衣架",
+    "吊衣架",
+    "電視",
+    "全面禁菸",
+    "硬木或實木地板",
+    "中文"
+  ]
+}

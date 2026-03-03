@@ -1,0 +1,27 @@
+{
+  "hotel_id": "10282666",
+  "name": "綠島沿海民宿",
+  "url": "https://www.booking.com/hotel/tw/lu-dao-yan-hai-min-su.zh-tw.html",
+  "lang": "zh-tw",
+  "address": {
+    "street": "綠島鄉中寮180號",
+    "locality": "中寮180號",
+    "region": "台東縣",
+    "country": "臺灣",
+    "postal_code": "951"
+  },
+  "latitude": 22.6734938199057,
+  "longitude": 121.473789664287,
+  "score": 9.1,
+  "review_count": 41,
+  "description": "Green Island Coastal Homestay 位於綠島鄉，距離中寮海灘（Zhongliao Beach） 400 公尺，距離綠島燈塔 1.1 公里。住宿全館提供 WiFi（免費）。 Green Island Coastal Homestay 距離綠島人權文化園區 2.5 公里，距離朝日溫泉 7.6 公里。",
+  "amenities": [
+    "免費無線網路",
+    "免費停車",
+    "浮潛",
+    "潛水",
+    "空調",
+    "全面禁菸",
+    "中文"
+  ]
+}
